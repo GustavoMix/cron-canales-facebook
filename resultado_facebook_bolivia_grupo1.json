@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generado_en": "2026-11-28T20:48:55.730392+00:00",
+  "generado_en": "2026-11-29T01:54:05.612397+00:00",
   "fuentes_revisadas": 35,
-  "en_vivo": 0,
+  "en_vivo": 1,
   "resultados": [
     {
       "nombre": "UNITEL",
@@ -31,7 +31,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:38:30.764395+00:00",
+      "revisado_en": "2026-11-29T01:43:38.619089+00:00",
       "error": null
     },
     {
@@ -47,8 +47,8 @@
       "en_vivo": false,
       "estado": "offline",
       "titulo": "Red Uno de Bolivia",
-      "video_id": "1521781799839541",
-      "url_video": "https://www.facebook.com/100069128365699/videos/1521781799839541",
+      "video_id": "987987787718074",
+      "url_video": "https://www.facebook.com/100069128365699/videos/987987787718074",
       "confianza": 0,
       "ruta_detectada": null,
       "motivos": [],
@@ -61,7 +61,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:38:49.828868+00:00",
+      "revisado_en": "2026-11-29T01:43:58.751990+00:00",
       "error": null
     },
     {
@@ -91,7 +91,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:39:09.231417+00:00",
+      "revisado_en": "2026-11-29T01:44:18.120924+00:00",
       "error": null
     },
     {
@@ -121,7 +121,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:39:28.969370+00:00",
+      "revisado_en": "2026-11-29T01:44:38.311993+00:00",
       "error": null
     },
     {
@@ -147,7 +147,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:39:47.869500+00:00",
+      "revisado_en": "2026-11-29T01:44:57.091086+00:00",
       "error": null
     },
     {
@@ -160,24 +160,26 @@
       "tipo": "pagina",
       "identificador": "atbmediabol",
       "icono_url": "https://graph.facebook.com/atbmediabol/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
+      "en_vivo": true,
+      "estado": "live",
       "titulo": "ATB Media",
-      "video_id": "1153912333773430",
-      "url_video": "https://www.facebook.com/61566630702281/videos/1153912333773430",
-      "confianza": 0,
-      "ruta_detectada": null,
-      "motivos": [],
-      "espectadores": null,
+      "video_id": "1139670048698767",
+      "url_video": "https://www.facebook.com/61566630702281/videos/1139670048698767",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/atbmediabol/live/",
+      "motivos": [
+        "aria_live"
+      ],
+      "espectadores": 5900,
       "marcadores": [
         "html_is_live",
-        "html_is_live_streaming",
-        "html_is_currently_live",
         "html_broadcast_id",
-        "html_broadcast_status"
+        "html_is_live_streaming",
+        "html_broadcast_status",
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:40:05.624320+00:00",
+      "revisado_en": "2026-11-29T01:45:15.117620+00:00",
       "error": null
     },
     {
@@ -192,7 +194,7 @@
       "icono_url": "https://graph.facebook.com/rtpbolivia/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "RTP Bolivia",
+      "titulo": "Indicador de estado activo",
       "video_id": "2063544807650819",
       "url_video": "https://www.facebook.com/100069549241506/videos/2063544807650819",
       "confianza": 0,
@@ -207,7 +209,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:40:24.497613+00:00",
+      "revisado_en": "2026-11-29T01:45:30.988897+00:00",
       "error": null
     },
     {
@@ -222,24 +224,22 @@
       "icono_url": "https://graph.facebook.com/patboliviahd/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "2:03:44",
-      "video_id": "29258494610426939",
-      "url_video": "https://www.facebook.com/patboliviahd/videos/29258494610426939/",
-      "confianza": -370,
+      "titulo": "Pat Bolivia",
+      "video_id": "1159185496649199",
+      "url_video": "https://www.facebook.com/100064473170863/videos/1159185496649199",
+      "confianza": 0,
       "ruta_detectada": null,
-      "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
-      ],
+      "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:40:43.055104+00:00",
+      "revisado_en": "2026-11-29T01:45:50.580436+00:00",
       "error": null
     },
     {
@@ -265,7 +265,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:41:00.903825+00:00",
+      "revisado_en": "2026-11-29T01:46:09.361141+00:00",
       "error": null
     },
     {
@@ -298,7 +298,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:41:18.449413+00:00",
+      "revisado_en": "2026-11-29T01:46:26.988823+00:00",
       "error": null
     },
     {
@@ -330,7 +330,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:41:36.868005+00:00",
+      "revisado_en": "2026-11-29T01:46:45.339241+00:00",
       "error": null
     },
     {
@@ -363,7 +363,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:41:54.920731+00:00",
+      "revisado_en": "2026-11-29T01:47:03.522926+00:00",
       "error": null
     },
     {
@@ -395,7 +395,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:42:12.928625+00:00",
+      "revisado_en": "2026-11-29T01:47:21.526238+00:00",
       "error": null
     },
     {
@@ -410,9 +410,9 @@
       "icono_url": "https://graph.facebook.com/telecbolivia/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1:06:23",
-      "video_id": "2118815388748848",
-      "url_video": "https://www.facebook.com/telecbolivia/videos/2118815388748848/",
+      "titulo": "54:22",
+      "video_id": "1078748191848957",
+      "url_video": "https://www.facebook.com/telecbolivia/videos/1078748191848957/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -427,7 +427,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:42:31.067722+00:00",
+      "revisado_en": "2026-11-29T01:47:39.500002+00:00",
       "error": null
     },
     {
@@ -459,7 +459,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:42:48.983604+00:00",
+      "revisado_en": "2026-11-29T01:47:57.475162+00:00",
       "error": null
     },
     {
@@ -486,7 +486,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:43:07.432343+00:00",
+      "revisado_en": "2026-11-29T01:48:15.433394+00:00",
       "error": null
     },
     {
@@ -519,7 +519,7 @@
         "texto_en_directo"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:43:25.455765+00:00",
+      "revisado_en": "2026-11-29T01:48:33.423184+00:00",
       "error": null
     },
     {
@@ -551,7 +551,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:43:43.262796+00:00",
+      "revisado_en": "2026-11-29T01:48:51.396230+00:00",
       "error": null
     },
     {
@@ -578,7 +578,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:44:01.382665+00:00",
+      "revisado_en": "2026-11-29T01:49:09.361266+00:00",
       "error": null
     },
     {
@@ -604,7 +604,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:44:19.148961+00:00",
+      "revisado_en": "2026-11-29T01:49:27.156159+00:00",
       "error": null
     },
     {
@@ -636,7 +636,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:44:36.660350+00:00",
+      "revisado_en": "2026-11-29T01:49:45.062342+00:00",
       "error": null
     },
     {
@@ -668,7 +668,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:44:54.467623+00:00",
+      "revisado_en": "2026-11-29T01:50:03.231566+00:00",
       "error": null
     },
     {
@@ -683,9 +683,9 @@
       "icono_url": "https://graph.facebook.com/VictorHugoBolivia/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "55:49",
-      "video_id": "2362031041000276",
-      "url_video": "https://www.facebook.com/VictorHugoBolivia/videos/2362031041000276/",
+      "titulo": "56:05",
+      "video_id": "1147530211361026",
+      "url_video": "https://www.facebook.com/VictorHugoBolivia/videos/1147530211361026/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -700,7 +700,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:45:12.242871+00:00",
+      "revisado_en": "2026-11-29T01:50:21.425976+00:00",
       "error": null
     },
     {
@@ -732,7 +732,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:45:30.093560+00:00",
+      "revisado_en": "2026-11-29T01:50:39.280306+00:00",
       "error": null
     },
     {
@@ -759,7 +759,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:45:47.941715+00:00",
+      "revisado_en": "2026-11-29T01:50:57.122440+00:00",
       "error": null
     },
     {
@@ -774,9 +774,9 @@
       "icono_url": "https://graph.facebook.com/FapTvBolivia/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "49:22",
-      "video_id": "2691923224600986",
-      "url_video": "https://www.facebook.com/FapTvBolivia/videos/2691923224600986/",
+      "titulo": "51:36",
+      "video_id": "1795556485071425",
+      "url_video": "https://www.facebook.com/FapTvBolivia/videos/1795556485071425/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -791,7 +791,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:46:05.755406+00:00",
+      "revisado_en": "2026-11-29T01:51:14.942483+00:00",
       "error": null
     },
     {
@@ -818,7 +818,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:46:23.589672+00:00",
+      "revisado_en": "2026-11-29T01:51:32.797316+00:00",
       "error": null
     },
     {
@@ -850,7 +850,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:46:41.343371+00:00",
+      "revisado_en": "2026-11-29T01:51:50.642844+00:00",
       "error": null
     },
     {
@@ -883,7 +883,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:46:59.178430+00:00",
+      "revisado_en": "2026-11-29T01:52:08.755932+00:00",
       "error": null
     },
     {
@@ -909,7 +909,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:47:17.249139+00:00",
+      "revisado_en": "2026-11-29T01:52:26.642514+00:00",
       "error": null
     },
     {
@@ -941,7 +941,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:47:34.697633+00:00",
+      "revisado_en": "2026-11-29T01:52:44.107867+00:00",
       "error": null
     },
     {
@@ -967,7 +967,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:47:52.714241+00:00",
+      "revisado_en": "2026-11-29T01:53:02.184225+00:00",
       "error": null
     },
     {
@@ -994,7 +994,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:48:10.153537+00:00",
+      "revisado_en": "2026-11-29T01:53:19.788203+00:00",
       "error": null
     },
     {
@@ -1009,9 +1009,9 @@
       "icono_url": "https://graph.facebook.com/BoliviaAlAireTV/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "19,9 mil visualizaciones",
-      "video_id": "1498333635565183",
-      "url_video": "https://www.facebook.com/BoliviaAlAireTV/videos/1498333635565183/",
+      "titulo": "48:34",
+      "video_id": "1580115710805219",
+      "url_video": "https://www.facebook.com/BoliviaAlAireTV/videos/1580115710805219/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -1026,7 +1026,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:48:27.966220+00:00",
+      "revisado_en": "2026-11-29T01:53:37.789548+00:00",
       "error": null
     },
     {
@@ -1059,7 +1059,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-28T20:48:45.805545+00:00",
+      "revisado_en": "2026-11-29T01:53:55.684335+00:00",
       "error": null
     }
   ]
