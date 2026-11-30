@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generado_en": "2026-11-30T10:51:29.074446+00:00",
+  "generado_en": "2026-11-30T11:59:27.485747+00:00",
   "fuentes_revisadas": 308,
-  "en_vivo": 7,
+  "en_vivo": 11,
   "resultados": [
     {
       "nombre": "UNITEL",
@@ -5195,7 +5195,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:13:46.445946+00:00",
+      "revisado_en": "2026-11-30T11:49:16.674586+00:00",
       "error": null
     },
     {
@@ -5211,8 +5211,8 @@
       "en_vivo": true,
       "estado": "live",
       "titulo": "CDN 37",
-      "video_id": "1251499617447866",
-      "url_video": "https://www.facebook.com/100064283455585/videos/1251499617447866",
+      "video_id": "1399577978724349",
+      "url_video": "https://www.facebook.com/100064283455585/videos/1399577978724349",
       "confianza": 100,
       "ruta_detectada": "https://www.facebook.com/cdn.com.do/live/",
       "motivos": [
@@ -5227,7 +5227,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:14:06.100065+00:00",
+      "revisado_en": "2026-11-30T11:49:36.039006+00:00",
       "error": null
     },
     {
@@ -5243,8 +5243,8 @@
       "en_vivo": false,
       "estado": "offline",
       "titulo": "Canal 4 Nicaragua",
-      "video_id": "1613296623458161",
-      "url_video": "https://www.facebook.com/100064761756326/videos/1613296623458161",
+      "video_id": "1388349456546827",
+      "url_video": "https://www.facebook.com/100064761756326/videos/1388349456546827",
       "confianza": 0,
       "ruta_detectada": null,
       "motivos": [],
@@ -5257,7 +5257,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:14:21.791841+00:00",
+      "revisado_en": "2026-11-30T11:49:51.332127+00:00",
       "error": null
     },
     {
@@ -5270,24 +5270,26 @@
       "tipo": "pagina",
       "identificador": "AztecaNoticias",
       "icono_url": "https://graph.facebook.com/AztecaNoticias/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
+      "en_vivo": true,
+      "estado": "live",
       "titulo": "Azteca Noticias",
-      "video_id": "2728602470891561",
-      "url_video": "https://www.facebook.com/100069563637018/videos/2728602470891561",
-      "confianza": 0,
-      "ruta_detectada": null,
-      "motivos": [],
-      "espectadores": null,
+      "video_id": "4811616755735957",
+      "url_video": "https://www.facebook.com/100069563637018/videos/4811616755735957",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/AztecaNoticias/live/",
+      "motivos": [
+        "aria_live"
+      ],
+      "espectadores": 560000,
       "marcadores": [
         "html_is_live",
-        "html_is_live_streaming",
-        "html_is_currently_live",
         "html_broadcast_id",
-        "html_broadcast_status"
+        "html_is_live_streaming",
+        "html_broadcast_status",
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:14:40.935539+00:00",
+      "revisado_en": "2026-11-30T11:50:10.697958+00:00",
       "error": null
     },
     {
@@ -5317,7 +5319,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:15:00.827292+00:00",
+      "revisado_en": "2026-11-30T11:50:25.680633+00:00",
       "error": null
     },
     {
@@ -5347,7 +5349,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:15:19.873015+00:00",
+      "revisado_en": "2026-11-30T11:50:44.753689+00:00",
       "error": null
     },
     {
@@ -5377,7 +5379,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:15:39.165002+00:00",
+      "revisado_en": "2026-11-30T11:51:03.686922+00:00",
       "error": null
     },
     {
@@ -5403,7 +5405,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:15:59.170530+00:00",
+      "revisado_en": "2026-11-30T11:51:23.556061+00:00",
       "error": null
     },
     {
@@ -5418,19 +5420,22 @@
       "icono_url": "https://graph.facebook.com/AMUNLaPaz/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": null,
-      "video_id": null,
-      "url_video": null,
-      "confianza": null,
+      "titulo": "Agencia Municipal de Noticias",
+      "video_id": "1704427174807430",
+      "url_video": "https://www.facebook.com/100064127555592/videos/1704427174807430",
+      "confianza": 0,
       "ruta_detectada": null,
       "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_is_live_streaming",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:16:16.659991+00:00",
+      "revisado_en": "2026-11-30T11:51:41.042138+00:00",
       "error": null
     },
     {
@@ -5462,7 +5467,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:16:34.525368+00:00",
+      "revisado_en": "2026-11-30T11:52:00.496402+00:00",
       "error": null
     },
     {
@@ -5494,7 +5499,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:16:52.581688+00:00",
+      "revisado_en": "2026-11-30T11:52:18.820225+00:00",
       "error": null
     },
     {
@@ -5520,7 +5525,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:17:10.617584+00:00",
+      "revisado_en": "2026-11-30T11:52:37.015781+00:00",
       "error": null
     },
     {
@@ -5552,7 +5557,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:17:28.194452+00:00",
+      "revisado_en": "2026-11-30T11:52:54.611273+00:00",
       "error": null
     },
     {
@@ -5579,7 +5584,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:17:46.310104+00:00",
+      "revisado_en": "2026-11-30T11:53:12.637598+00:00",
       "error": null
     },
     {
@@ -5611,7 +5616,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:18:04.236523+00:00",
+      "revisado_en": "2026-11-30T11:53:30.557226+00:00",
       "error": null
     },
     {
@@ -5638,7 +5643,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:18:22.304865+00:00",
+      "revisado_en": "2026-11-30T11:53:48.626168+00:00",
       "error": null
     },
     {
@@ -5670,7 +5675,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:18:40.124032+00:00",
+      "revisado_en": "2026-11-30T11:54:06.645247+00:00",
       "error": null
     },
     {
@@ -5685,19 +5690,22 @@
       "icono_url": "https://graph.facebook.com/SecretariaMunicipalDeTransitoyTransporte/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": null,
-      "video_id": null,
-      "url_video": null,
-      "confianza": null,
+      "titulo": "Secretaría Municipal de Tránsito y Transporte",
+      "video_id": "2209133783006438",
+      "url_video": "https://www.facebook.com/100067144184747/videos/2209133783006438",
+      "confianza": 0,
       "ruta_detectada": null,
       "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_is_live_streaming",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:18:58.417863+00:00",
+      "revisado_en": "2026-11-30T11:54:25.388561+00:00",
       "error": null
     },
     {
@@ -5712,24 +5720,22 @@
       "icono_url": "https://graph.facebook.com/GobSantaCruz/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "28:39",
-      "video_id": "4038840879743563",
-      "url_video": "https://www.facebook.com/GobSantaCruz/videos/4038840879743563/",
-      "confianza": -370,
+      "titulo": "Gobernación de Santa Cruz",
+      "video_id": "1018738744628971",
+      "url_video": "https://www.facebook.com/100064732924861/videos/1018738744628971",
+      "confianza": 0,
       "ruta_detectada": null,
-      "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
-      ],
+      "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:19:16.366996+00:00",
+      "revisado_en": "2026-11-30T11:54:44.266119+00:00",
       "error": null
     },
     {
@@ -5742,26 +5748,26 @@
       "tipo": "pagina",
       "identificador": "ATBDigital",
       "icono_url": "https://graph.facebook.com/ATBDigital/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "5:12:10",
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "ATB Digital",
       "video_id": "1523998116444800",
-      "url_video": "https://www.facebook.com/ATBDigital/videos/1523998116444800/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "url_video": "https://www.facebook.com/61566333384347/videos/1523998116444800",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/ATBDigital/videos/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 4100,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:19:34.538610+00:00",
+      "revisado_en": "2026-11-30T11:55:03.390902+00:00",
       "error": null
     },
     {
@@ -5774,27 +5780,27 @@
       "tipo": "pagina",
       "identificador": "FidesTV",
       "icono_url": "https://graph.facebook.com/FidesTV/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "1:00:44",
-      "video_id": "3721575808006602",
-      "url_video": "https://www.facebook.com/FidesTV/videos/3721575808006602/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "fidestv",
+      "video_id": "2638104553319367",
+      "url_video": "https://www.facebook.com/100063710400583/videos/2638104553319367",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/FidesTV/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 1000,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live",
         "texto_en_directo"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:19:52.495788+00:00",
+      "revisado_en": "2026-11-30T11:55:23.603410+00:00",
       "error": null
     },
     {
@@ -5807,26 +5813,26 @@
       "tipo": "pagina",
       "identificador": "eldeberradio",
       "icono_url": "https://graph.facebook.com/eldeberradio/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "55:04",
-      "video_id": "4666852563634942",
-      "url_video": "https://www.facebook.com/eldeberradio/videos/4666852563634942/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "El Deber Radio",
+      "video_id": "1026032850556618",
+      "url_video": "https://www.facebook.com/100072454578597/videos/1026032850556618",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/eldeberradio/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 7300,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:20:11.480507+00:00",
+      "revisado_en": "2026-11-30T11:55:38.488279+00:00",
       "error": null
     },
     {
@@ -5841,24 +5847,22 @@
       "icono_url": "https://graph.facebook.com/radiofidescb/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "2:11:09",
-      "video_id": "1636732134040653",
-      "url_video": "https://www.facebook.com/radiofidescb/videos/1636732134040653/",
-      "confianza": -370,
+      "titulo": "Radio Fides Cochabamba",
+      "video_id": "1788459218908315",
+      "url_video": "https://www.facebook.com/100037288484799/videos/1788459218908315",
+      "confianza": 0,
       "ruta_detectada": null,
-      "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
-      ],
+      "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:20:29.519982+00:00",
+      "revisado_en": "2026-11-30T11:55:53.536269+00:00",
       "error": null
     },
     {
@@ -5873,24 +5877,23 @@
       "icono_url": "https://graph.facebook.com/GADTarija/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "54:56",
+      "titulo": "Gobierno Autónomo Departamental de Tarija",
       "video_id": "1156426850124787",
-      "url_video": "https://www.facebook.com/GADTarija/videos/1156426850124787/",
-      "confianza": -370,
+      "url_video": "https://www.facebook.com/100064661863467/videos/1156426850124787",
+      "confianza": 0,
       "ruta_detectada": null,
-      "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
-      ],
+      "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_broadcast_status",
+        "texto_en_directo"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:20:47.375903+00:00",
+      "revisado_en": "2026-11-30T11:56:12.379343+00:00",
       "error": null
     },
     {
@@ -5917,7 +5920,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:21:05.325953+00:00",
+      "revisado_en": "2026-11-30T11:56:31.446588+00:00",
       "error": null
     },
     {
@@ -5932,24 +5935,22 @@
       "icono_url": "https://graph.facebook.com/GobernacionDeOruro/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1:02:48",
-      "video_id": "1146310421216419",
-      "url_video": "https://www.facebook.com/GobernacionDeOruro/videos/1146310421216419/",
-      "confianza": -370,
+      "titulo": "Gobierno Autónomo Departamental de Oruro - Bolivia",
+      "video_id": "1129833469680232",
+      "url_video": "https://www.facebook.com/100088682418450/videos/1129833469680232",
+      "confianza": 0,
       "ruta_detectada": null,
-      "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
-      ],
+      "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:21:23.366523+00:00",
+      "revisado_en": "2026-11-30T11:56:49.615874+00:00",
       "error": null
     },
     {
@@ -5975,7 +5976,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:21:41.328755+00:00",
+      "revisado_en": "2026-11-30T11:57:08.680117+00:00",
       "error": null
     },
     {
@@ -6007,7 +6008,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:21:58.794248+00:00",
+      "revisado_en": "2026-11-30T11:57:26.230935+00:00",
       "error": null
     },
     {
@@ -6039,7 +6040,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:22:16.992225+00:00",
+      "revisado_en": "2026-11-30T11:57:44.332593+00:00",
       "error": null
     },
     {
@@ -6071,7 +6072,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:22:34.923155+00:00",
+      "revisado_en": "2026-11-30T11:58:02.503491+00:00",
       "error": null
     },
     {
@@ -6099,7 +6100,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:22:52.771100+00:00",
+      "revisado_en": "2026-11-30T11:58:20.470897+00:00",
       "error": null
     },
     {
@@ -6131,7 +6132,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:23:10.859819+00:00",
+      "revisado_en": "2026-11-30T11:58:38.722429+00:00",
       "error": null
     },
     {
@@ -6158,7 +6159,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:23:28.776978+00:00",
+      "revisado_en": "2026-11-30T11:58:56.709170+00:00",
       "error": null
     },
     {
@@ -6191,7 +6192,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-11-30T02:23:47.013685+00:00",
+      "revisado_en": "2026-11-30T11:59:14.767814+00:00",
       "error": null
     },
     {
