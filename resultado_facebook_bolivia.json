@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generado_en": "2026-12-01T12:32:30.941154+00:00",
+  "generado_en": "2026-12-01T19:30:18.916625+00:00",
   "fuentes_revisadas": 308,
-  "en_vivo": 18,
+  "en_vivo": 20,
   "resultados": [
     {
       "nombre": "UNITEL",
@@ -5195,7 +5195,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:08:10.781498+00:00",
+      "revisado_en": "2026-12-01T19:20:04.590571+00:00",
       "error": null
     },
     {
@@ -5208,24 +5208,26 @@
       "tipo": "pagina",
       "identificador": "cdn.com.do",
       "icono_url": "https://graph.facebook.com/cdn.com.do/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
+      "en_vivo": true,
+      "estado": "live",
       "titulo": "CDN 37",
-      "video_id": "24379645371626234",
-      "url_video": "https://www.facebook.com/100064283455585/videos/24379645371626234",
-      "confianza": 0,
-      "ruta_detectada": null,
-      "motivos": [],
-      "espectadores": null,
+      "video_id": "1503229005057548",
+      "url_video": "https://www.facebook.com/100064283455585/videos/1503229005057548",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/cdn.com.do/live/",
+      "motivos": [
+        "aria_live"
+      ],
+      "espectadores": 1000,
       "marcadores": [
         "html_is_live",
-        "html_is_live_streaming",
-        "html_is_currently_live",
         "html_broadcast_id",
-        "html_broadcast_status"
+        "html_is_live_streaming",
+        "html_broadcast_status",
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:08:29.641066+00:00",
+      "revisado_en": "2026-12-01T19:20:24.397962+00:00",
       "error": null
     },
     {
@@ -5255,7 +5257,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:08:48.706331+00:00",
+      "revisado_en": "2026-12-01T19:20:40.166276+00:00",
       "error": null
     },
     {
@@ -5285,7 +5287,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:09:07.533630+00:00",
+      "revisado_en": "2026-12-01T19:20:59.608188+00:00",
       "error": null
     },
     {
@@ -5315,7 +5317,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:09:26.720973+00:00",
+      "revisado_en": "2026-12-01T19:21:19.039305+00:00",
       "error": null
     },
     {
@@ -5331,8 +5333,8 @@
       "en_vivo": false,
       "estado": "offline",
       "titulo": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
-      "video_id": "1947154700001585",
-      "url_video": "https://www.facebook.com/100069181930821/videos/1947154700001585",
+      "video_id": "874583147180195",
+      "url_video": "https://www.facebook.com/100069181930821/videos/874583147180195",
       "confianza": 0,
       "ruta_detectada": null,
       "motivos": [],
@@ -5345,7 +5347,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:09:45.309581+00:00",
+      "revisado_en": "2026-12-01T19:21:38.395524+00:00",
       "error": null
     },
     {
@@ -5363,9 +5365,11 @@
       "titulo": "Policía Boliviana",
       "video_id": "1785453502746447",
       "url_video": "https://www.facebook.com/100064953363078/videos/1785453502746447",
-      "confianza": 0,
+      "confianza": 30,
       "ruta_detectada": null,
-      "motivos": [],
+      "motivos": [
+        "debil: en vivo "
+      ],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
@@ -5375,7 +5379,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:10:03.829328+00:00",
+      "revisado_en": "2026-12-01T19:21:57.695370+00:00",
       "error": null
     },
     {
@@ -5401,7 +5405,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:10:23.676961+00:00",
+      "revisado_en": "2026-12-01T19:22:18.367192+00:00",
       "error": null
     },
     {
@@ -5416,19 +5420,22 @@
       "icono_url": "https://graph.facebook.com/AMUNLaPaz/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": null,
-      "video_id": null,
-      "url_video": null,
-      "confianza": null,
+      "titulo": "Agencia Municipal de Noticias",
+      "video_id": "1704427174807430",
+      "url_video": "https://www.facebook.com/100064127555592/videos/1704427174807430",
+      "confianza": 0,
       "ruta_detectada": null,
       "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_is_live_streaming",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:10:41.195856+00:00",
+      "revisado_en": "2026-12-01T19:22:36.036094+00:00",
       "error": null
     },
     {
@@ -5443,9 +5450,9 @@
       "icono_url": "https://graph.facebook.com/gobernaciondelapaz/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "56:32",
-      "video_id": "1205962718634947",
-      "url_video": "https://www.facebook.com/gobernaciondelapaz/videos/1205962718634947/",
+      "titulo": "716 visualizaciones",
+      "video_id": "2356089045152297",
+      "url_video": "https://www.facebook.com/gobernaciondelapaz/videos/2356089045152297/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -5460,7 +5467,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:10:59.510909+00:00",
+      "revisado_en": "2026-12-01T19:22:55.018492+00:00",
       "error": null
     },
     {
@@ -5475,9 +5482,9 @@
       "icono_url": "https://graph.facebook.com/ElAltoAlcaldia/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "33:37",
-      "video_id": "2169502393773672",
-      "url_video": "https://www.facebook.com/ElAltoAlcaldia/videos/2169502393773672/",
+      "titulo": "11:36",
+      "video_id": "29624072393896270",
+      "url_video": "https://www.facebook.com/ElAltoAlcaldia/videos/29624072393896270/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -5492,7 +5499,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:11:17.395732+00:00",
+      "revisado_en": "2026-12-01T19:23:13.339756+00:00",
       "error": null
     },
     {
@@ -5518,7 +5525,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:11:35.400829+00:00",
+      "revisado_en": "2026-12-01T19:23:31.401672+00:00",
       "error": null
     },
     {
@@ -5533,9 +5540,9 @@
       "icono_url": "https://graph.facebook.com/GobernacionDeCochabamba/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "Conferencia de Prensa",
-      "video_id": "2174074729869167",
-      "url_video": "https://www.facebook.com/GobernacionDeCochabamba/videos/2174074729869167/",
+      "titulo": "Conferencia de prensa",
+      "video_id": "1766519597772061",
+      "url_video": "https://www.facebook.com/GobernacionDeCochabamba/videos/1766519597772061/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -5550,7 +5557,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:11:52.896508+00:00",
+      "revisado_en": "2026-12-01T19:23:49.106380+00:00",
       "error": null
     },
     {
@@ -5577,7 +5584,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:12:10.867144+00:00",
+      "revisado_en": "2026-12-01T19:24:07.214381+00:00",
       "error": null
     },
     {
@@ -5609,7 +5616,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:12:28.625654+00:00",
+      "revisado_en": "2026-12-01T19:24:25.238189+00:00",
       "error": null
     },
     {
@@ -5636,7 +5643,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:12:46.541983+00:00",
+      "revisado_en": "2026-12-01T19:24:43.476542+00:00",
       "error": null
     },
     {
@@ -5668,7 +5675,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:13:04.242046+00:00",
+      "revisado_en": "2026-12-01T19:25:01.472338+00:00",
       "error": null
     },
     {
@@ -5695,7 +5702,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:13:22.303588+00:00",
+      "revisado_en": "2026-12-01T19:25:19.737870+00:00",
       "error": null
     },
     {
@@ -5727,7 +5734,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:13:40.111723+00:00",
+      "revisado_en": "2026-12-01T19:25:37.949593+00:00",
       "error": null
     },
     {
@@ -5742,9 +5749,9 @@
       "icono_url": "https://graph.facebook.com/ATBDigital/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "58:56",
-      "video_id": "3691752614312735",
-      "url_video": "https://www.facebook.com/ATBDigital/videos/3691752614312735/",
+      "titulo": "58:48",
+      "video_id": "1479127307646094",
+      "url_video": "https://www.facebook.com/ATBDigital/videos/1479127307646094/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -5759,7 +5766,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:13:58.354476+00:00",
+      "revisado_en": "2026-12-01T19:25:56.777046+00:00",
       "error": null
     },
     {
@@ -5772,27 +5779,27 @@
       "tipo": "pagina",
       "identificador": "FidesTV",
       "icono_url": "https://graph.facebook.com/FidesTV/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "48:37",
-      "video_id": "2327124344711304",
-      "url_video": "https://www.facebook.com/FidesTV/videos/2327124344711304/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "fidestv",
+      "video_id": "2805214616547420",
+      "url_video": "https://www.facebook.com/100063710400583/videos/2805214616547420",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/FidesTV/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 1000,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live",
         "texto_en_directo"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:14:16.302482+00:00",
+      "revisado_en": "2026-12-01T19:26:14.924764+00:00",
       "error": null
     },
     {
@@ -5808,8 +5815,8 @@
       "en_vivo": true,
       "estado": "live",
       "titulo": "El Deber Radio",
-      "video_id": "2069631903748724",
-      "url_video": "https://www.facebook.com/100072454578597/videos/2069631903748724",
+      "video_id": "1680416063438477",
+      "url_video": "https://www.facebook.com/100072454578597/videos/1680416063438477",
       "confianza": 100,
       "ruta_detectada": "https://www.facebook.com/eldeberradio/live/",
       "motivos": [
@@ -5824,7 +5831,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:14:34.174986+00:00",
+      "revisado_en": "2026-12-01T19:26:29.611436+00:00",
       "error": null
     },
     {
@@ -5839,9 +5846,9 @@
       "icono_url": "https://graph.facebook.com/radiofidescb/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "57:25",
-      "video_id": "1647642314072602",
-      "url_video": "https://www.facebook.com/radiofidescb/videos/1647642314072602/",
+      "titulo": "1:00:40",
+      "video_id": "1468508694724378",
+      "url_video": "https://www.facebook.com/radiofidescb/videos/1468508694724378/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -5856,7 +5863,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:14:49.035708+00:00",
+      "revisado_en": "2026-12-01T19:26:45.306957+00:00",
       "error": null
     },
     {
@@ -5871,9 +5878,9 @@
       "icono_url": "https://graph.facebook.com/GADTarija/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "54:56",
-      "video_id": "1156426850124787",
-      "url_video": "https://www.facebook.com/GADTarija/videos/1156426850124787/",
+      "titulo": "54:39",
+      "video_id": "1534336345538568",
+      "url_video": "https://www.facebook.com/GADTarija/videos/1534336345538568/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -5888,7 +5895,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:15:07.035242+00:00",
+      "revisado_en": "2026-12-01T19:27:03.454132+00:00",
       "error": null
     },
     {
@@ -5915,7 +5922,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:15:24.828137+00:00",
+      "revisado_en": "2026-12-01T19:27:21.587428+00:00",
       "error": null
     },
     {
@@ -5947,7 +5954,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:15:42.768080+00:00",
+      "revisado_en": "2026-12-01T19:27:39.608405+00:00",
       "error": null
     },
     {
@@ -5973,7 +5980,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:16:00.665369+00:00",
+      "revisado_en": "2026-12-01T19:27:57.796025+00:00",
       "error": null
     },
     {
@@ -6006,7 +6013,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:16:18.141275+00:00",
+      "revisado_en": "2026-12-01T19:28:15.542179+00:00",
       "error": null
     },
     {
@@ -6021,9 +6028,9 @@
       "icono_url": "https://graph.facebook.com/GobChuquisaca/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "55:45",
-      "video_id": "2423950898374732",
-      "url_video": "https://www.facebook.com/GobChuquisaca/videos/2423950898374732/",
+      "titulo": "41:08",
+      "video_id": "1181851704268502",
+      "url_video": "https://www.facebook.com/GobChuquisaca/videos/1181851704268502/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -6038,7 +6045,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:16:36.157920+00:00",
+      "revisado_en": "2026-12-01T19:28:33.812168+00:00",
       "error": null
     },
     {
@@ -6070,7 +6077,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:16:54.028924+00:00",
+      "revisado_en": "2026-12-01T19:28:51.867768+00:00",
       "error": null
     },
     {
@@ -6098,7 +6105,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:17:11.837168+00:00",
+      "revisado_en": "2026-12-01T19:29:10.003302+00:00",
       "error": null
     },
     {
@@ -6130,7 +6137,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:17:29.818268+00:00",
+      "revisado_en": "2026-12-01T19:29:28.104767+00:00",
       "error": null
     },
     {
@@ -6157,7 +6164,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:17:47.582954+00:00",
+      "revisado_en": "2026-12-01T19:29:46.298818+00:00",
       "error": null
     },
     {
@@ -6190,7 +6197,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-01T02:18:05.355935+00:00",
+      "revisado_en": "2026-12-01T19:30:04.507245+00:00",
       "error": null
     },
     {
