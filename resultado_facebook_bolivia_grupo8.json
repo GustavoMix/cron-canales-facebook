@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generado_en": "2026-12-04T08:50:05.443902+00:00",
+  "generado_en": "2026-12-04T17:39:43.636930+00:00",
   "fuentes_revisadas": 34,
-  "en_vivo": 1,
+  "en_vivo": 5,
   "resultados": [
     {
       "nombre": "W Radio México",
@@ -19,9 +19,11 @@
       "titulo": "W Radio",
       "video_id": "1128091356801200",
       "url_video": "https://www.facebook.com/100064870055041/videos/1128091356801200",
-      "confianza": 0,
+      "confianza": 30,
       "ruta_detectada": null,
-      "motivos": [],
+      "motivos": [
+        "debil: en vivo "
+      ],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
@@ -31,7 +33,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:39:36.512376+00:00",
+      "revisado_en": "2026-12-04T17:29:39.107557+00:00",
       "error": null
     },
     {
@@ -61,7 +63,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:39:57.430506+00:00",
+      "revisado_en": "2026-12-04T17:30:01.149900+00:00",
       "error": null
     },
     {
@@ -93,7 +95,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:40:18.444336+00:00",
+      "revisado_en": "2026-12-04T17:30:20.548553+00:00",
       "error": null
     },
     {
@@ -123,7 +125,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:40:40.570131+00:00",
+      "revisado_en": "2026-12-04T17:30:41.222929+00:00",
       "error": null
     },
     {
@@ -139,8 +141,8 @@
       "en_vivo": false,
       "estado": "offline",
       "titulo": "Radio Continental",
-      "video_id": "1881561343045876",
-      "url_video": "https://www.facebook.com/100064370842337/videos/1881561343045876",
+      "video_id": "1729353682304825",
+      "url_video": "https://www.facebook.com/100064370842337/videos/1729353682304825",
       "confianza": 0,
       "ruta_detectada": null,
       "motivos": [],
@@ -153,7 +155,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:41:00.076928+00:00",
+      "revisado_en": "2026-12-04T17:31:00.293859+00:00",
       "error": null
     },
     {
@@ -183,7 +185,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:41:19.772975+00:00",
+      "revisado_en": "2026-12-04T17:31:19.372454+00:00",
       "error": null
     },
     {
@@ -210,11 +212,10 @@
         "html_is_currently_live",
         "html_broadcast_id",
         "html_is_live_streaming",
-        "html_broadcast_status",
-        "texto_comento"
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:41:39.653407+00:00",
+      "revisado_en": "2026-12-04T17:31:38.357366+00:00",
       "error": null
     },
     {
@@ -242,7 +243,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:41:58.933425+00:00",
+      "revisado_en": "2026-12-04T17:31:57.075736+00:00",
       "error": null
     },
     {
@@ -274,7 +275,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:42:17.258664+00:00",
+      "revisado_en": "2026-12-04T17:32:15.318455+00:00",
       "error": null
     },
     {
@@ -306,7 +307,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:42:36.847332+00:00",
+      "revisado_en": "2026-12-04T17:32:34.604065+00:00",
       "error": null
     },
     {
@@ -319,27 +320,26 @@
       "tipo": "pagina",
       "identificador": "RadioBioBio",
       "icono_url": "https://graph.facebook.com/RadioBioBio/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "1:44:59",
-      "video_id": "980131631575394",
-      "url_video": "https://www.facebook.com/RadioBioBio/videos/980131631575394/",
-      "confianza": -340,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Radio Bio Bio",
+      "video_id": "4568411993432654",
+      "url_video": "https://www.facebook.com/100064470470473/videos/4568411993432654",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/RadioBioBio/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo ",
-        "debil:🔴 en vivo"
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 232000,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:42:56.053821+00:00",
+      "revisado_en": "2026-12-04T17:32:53.606890+00:00",
       "error": null
     },
     {
@@ -352,27 +352,26 @@
       "tipo": "pagina",
       "identificador": "Cooperativa",
       "icono_url": "https://graph.facebook.com/Cooperativa/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "23:53",
-      "video_id": "1556184486271205",
-      "url_video": "https://www.facebook.com/Cooperativa/videos/1556184486271205/",
-      "confianza": -340,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Cooperativa",
+      "video_id": "1657431319202275",
+      "url_video": "https://www.facebook.com/100067371517221/videos/1657431319202275",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/Cooperativa/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo ",
-        "debil:🔴 en vivo"
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 6500,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:43:14.518454+00:00",
+      "revisado_en": "2026-12-04T17:33:08.553965+00:00",
       "error": null
     },
     {
@@ -385,26 +384,26 @@
       "tipo": "pagina",
       "identificador": "adncl",
       "icono_url": "https://graph.facebook.com/adncl/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "2:22:10",
-      "video_id": "1125756067124880",
-      "url_video": "https://www.facebook.com/adncl/videos/1125756067124880/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "2,8 mill. seguidores • 49 seguidos",
+      "video_id": "1686150952913407",
+      "url_video": "https://www.facebook.com/100064636575674/videos/1686150952913407",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/adncl/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 21000,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:43:32.710865+00:00",
+      "revisado_en": "2026-12-04T17:33:23.997235+00:00",
       "error": null
     },
     {
@@ -419,9 +418,9 @@
       "icono_url": "https://graph.facebook.com/radionacionaldelperu/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "45:53",
-      "video_id": "2619117821887599",
-      "url_video": "https://www.facebook.com/radionacionaldelperu/videos/2619117821887599/",
+      "titulo": "25:29",
+      "video_id": "2136744936977750",
+      "url_video": "https://www.facebook.com/radionacionaldelperu/videos/2136744936977750/",
       "confianza": -340,
       "ruta_detectada": null,
       "motivos": [
@@ -437,7 +436,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:43:51.075909+00:00",
+      "revisado_en": "2026-12-04T17:33:38.888871+00:00",
       "error": null
     },
     {
@@ -464,7 +463,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:44:09.284731+00:00",
+      "revisado_en": "2026-12-04T17:33:56.973647+00:00",
       "error": null
     },
     {
@@ -477,26 +476,26 @@
       "tipo": "pagina",
       "identificador": "ondacero",
       "icono_url": "https://graph.facebook.com/ondacero/picture?type=large",
-      "en_vivo": true,
-      "estado": "live",
-      "titulo": "Onda Cero",
+      "en_vivo": false,
+      "estado": "offline",
+      "titulo": "6:22:25",
       "video_id": "1148228694746037",
-      "url_video": "https://www.facebook.com/100064276435706/videos/1148228694746037",
-      "confianza": 100,
-      "ruta_detectada": "https://www.facebook.com/ondacero/live/",
+      "url_video": "https://www.facebook.com/ondacero/videos/1148228694746037/",
+      "confianza": -370,
+      "ruta_detectada": null,
       "motivos": [
-        "aria_live"
+        "pasado:en vivo anteriores",
+        "pasado:vivo anteriores",
+        "debil: en vivo "
       ],
-      "espectadores": 54000,
+      "espectadores": null,
       "marcadores": [
         "html_is_live",
-        "html_broadcast_id",
         "html_is_live_streaming",
-        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:44:27.167628+00:00",
+      "revisado_en": "2026-12-04T17:34:14.978693+00:00",
       "error": null
     },
     {
@@ -524,7 +523,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:44:43.810698+00:00",
+      "revisado_en": "2026-12-04T17:34:32.870644+00:00",
       "error": null
     },
     {
@@ -551,7 +550,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:45:02.219380+00:00",
+      "revisado_en": "2026-12-04T17:34:50.793718+00:00",
       "error": null
     },
     {
@@ -583,7 +582,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:45:20.094934+00:00",
+      "revisado_en": "2026-12-04T17:35:08.648830+00:00",
       "error": null
     },
     {
@@ -610,7 +609,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:45:38.780522+00:00",
+      "revisado_en": "2026-12-04T17:35:26.736279+00:00",
       "error": null
     },
     {
@@ -638,7 +637,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:45:57.205473+00:00",
+      "revisado_en": "2026-12-04T17:35:44.514689+00:00",
       "error": null
     },
     {
@@ -651,26 +650,26 @@
       "tipo": "pagina",
       "identificador": "Noticias.Monumental",
       "icono_url": "https://graph.facebook.com/Noticias.Monumental/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "54:02",
-      "video_id": "1672372321225682",
-      "url_video": "https://www.facebook.com/Noticias.Monumental/videos/1672372321225682/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Noticias Monumental",
+      "video_id": "2197341707484441",
+      "url_video": "https://www.facebook.com/100045550682138/videos/2197341707484441",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/Noticias.Monumental/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 5500,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:46:16.016598+00:00",
+      "revisado_en": "2026-12-04T17:36:02.509835+00:00",
       "error": null
     },
     {
@@ -683,26 +682,26 @@
       "tipo": "pagina",
       "identificador": "NotiUno630",
       "icono_url": "https://graph.facebook.com/NotiUno630/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "2:00:03",
-      "video_id": "1476480104452428",
-      "url_video": "https://www.facebook.com/NotiUno630/videos/1476480104452428/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "NotiUno 630",
+      "video_id": "1628925895073629",
+      "url_video": "https://www.facebook.com/100067061222124/videos/1628925895073629",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/NotiUno630/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 1500,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:46:34.121811+00:00",
+      "revisado_en": "2026-12-04T17:36:17.607794+00:00",
       "error": null
     },
     {
@@ -734,7 +733,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:46:52.421860+00:00",
+      "revisado_en": "2026-12-04T17:36:32.990480+00:00",
       "error": null
     },
     {
@@ -749,9 +748,9 @@
       "icono_url": "https://graph.facebook.com/RadioYungasRY/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "33:23",
-      "video_id": "1432803172012846",
-      "url_video": "https://www.facebook.com/RadioYungasRY/videos/1432803172012846/",
+      "titulo": "34:53",
+      "video_id": "1037486211944754",
+      "url_video": "https://www.facebook.com/RadioYungasRY/videos/1037486211944754/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -766,7 +765,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:47:11.352781+00:00",
+      "revisado_en": "2026-12-04T17:36:51.061006+00:00",
       "error": null
     },
     {
@@ -794,7 +793,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:47:29.312539+00:00",
+      "revisado_en": "2026-12-04T17:37:08.922064+00:00",
       "error": null
     },
     {
@@ -820,7 +819,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:47:48.603430+00:00",
+      "revisado_en": "2026-12-04T17:37:27.322365+00:00",
       "error": null
     },
     {
@@ -847,7 +846,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:48:06.696416+00:00",
+      "revisado_en": "2026-12-04T17:37:45.478861+00:00",
       "error": null
     },
     {
@@ -879,7 +878,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:48:24.578665+00:00",
+      "revisado_en": "2026-12-04T17:38:03.606575+00:00",
       "error": null
     },
     {
@@ -906,7 +905,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:48:42.797193+00:00",
+      "revisado_en": "2026-12-04T17:38:21.349481+00:00",
       "error": null
     },
     {
@@ -938,7 +937,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:49:00.627900+00:00",
+      "revisado_en": "2026-12-04T17:38:39.181083+00:00",
       "error": null
     },
     {
@@ -953,9 +952,9 @@
       "icono_url": "https://graph.facebook.com/radiotvichilo/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "34:17",
-      "video_id": "1473296987542118",
-      "url_video": "https://www.facebook.com/radiotvichilo/videos/1473296987542118/",
+      "titulo": "20:03",
+      "video_id": "1129147576597943",
+      "url_video": "https://www.facebook.com/radiotvichilo/videos/1129147576597943/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -970,7 +969,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:49:19.152316+00:00",
+      "revisado_en": "2026-12-04T17:38:57.731714+00:00",
       "error": null
     },
     {
@@ -1002,7 +1001,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:49:37.142101+00:00",
+      "revisado_en": "2026-12-04T17:39:15.667437+00:00",
       "error": null
     },
     {
@@ -1017,9 +1016,9 @@
       "icono_url": "https://graph.facebook.com/SATELPaginaOficial1/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "49:28",
-      "video_id": "1026356423145146",
-      "url_video": "https://www.facebook.com/SATELPaginaOficial1/videos/1026356423145146/",
+      "titulo": "27:49",
+      "video_id": "1636912747519435",
+      "url_video": "https://www.facebook.com/SATELPaginaOficial1/videos/1636912747519435/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -1034,7 +1033,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-04T08:49:55.252465+00:00",
+      "revisado_en": "2026-12-04T17:39:33.757692+00:00",
       "error": null
     }
   ]
