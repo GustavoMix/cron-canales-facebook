@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generado_en": "2026-12-05T21:48:23.640160+00:00",
+  "generado_en": "2026-12-06T03:01:17.147452+00:00",
   "fuentes_revisadas": 35,
-  "en_vivo": 0,
+  "en_vivo": 1,
   "resultados": [
     {
       "nombre": "UNITEL",
@@ -31,7 +31,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:37:43.797720+00:00",
+      "revisado_en": "2026-12-06T02:50:45.876413+00:00",
       "error": null
     },
     {
@@ -61,7 +61,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:38:04.518906+00:00",
+      "revisado_en": "2026-12-06T02:51:05.920012+00:00",
       "error": null
     },
     {
@@ -91,7 +91,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:38:24.425118+00:00",
+      "revisado_en": "2026-12-06T02:51:25.277864+00:00",
       "error": null
     },
     {
@@ -121,7 +121,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:38:44.153354+00:00",
+      "revisado_en": "2026-12-06T02:51:45.289624+00:00",
       "error": null
     },
     {
@@ -147,7 +147,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:39:03.323244+00:00",
+      "revisado_en": "2026-12-06T02:52:04.257016+00:00",
       "error": null
     },
     {
@@ -160,24 +160,26 @@
       "tipo": "pagina",
       "identificador": "atbmediabol",
       "icono_url": "https://graph.facebook.com/atbmediabol/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "Indicador de estado activo",
-      "video_id": "1159424566574171",
-      "url_video": "https://www.facebook.com/61566630702281/videos/1159424566574171",
-      "confianza": 0,
-      "ruta_detectada": null,
-      "motivos": [],
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "ATB Media",
+      "video_id": "30153963290960710",
+      "url_video": "https://www.facebook.com/61566630702281/videos/30153963290960710",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/atbmediabol/live/",
+      "motivos": [
+        "aria_live"
+      ],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
-        "html_is_live_streaming",
-        "html_is_currently_live",
         "html_broadcast_id",
-        "html_broadcast_status"
+        "html_is_live_streaming",
+        "html_broadcast_status",
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:39:21.842893+00:00",
+      "revisado_en": "2026-12-06T02:52:22.562397+00:00",
       "error": null
     },
     {
@@ -207,7 +209,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:39:41.140113+00:00",
+      "revisado_en": "2026-12-06T02:52:37.730599+00:00",
       "error": null
     },
     {
@@ -222,24 +224,22 @@
       "icono_url": "https://graph.facebook.com/patboliviahd/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1:54:08",
-      "video_id": "2295393111004869",
-      "url_video": "https://www.facebook.com/patboliviahd/videos/2295393111004869/",
-      "confianza": -370,
+      "titulo": "Pat Bolivia",
+      "video_id": "2436164906916415",
+      "url_video": "https://www.facebook.com/100064473170863/videos/2436164906916415",
+      "confianza": 0,
       "ruta_detectada": null,
-      "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
-      ],
+      "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:40:00.554709+00:00",
+      "revisado_en": "2026-12-06T02:52:56.575701+00:00",
       "error": null
     },
     {
@@ -265,7 +265,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:40:18.841406+00:00",
+      "revisado_en": "2026-12-06T02:53:15.415943+00:00",
       "error": null
     },
     {
@@ -298,7 +298,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:40:36.907016+00:00",
+      "revisado_en": "2026-12-06T02:53:33.306502+00:00",
       "error": null
     },
     {
@@ -330,7 +330,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:40:55.522626+00:00",
+      "revisado_en": "2026-12-06T02:53:51.502361+00:00",
       "error": null
     },
     {
@@ -363,7 +363,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:41:13.868073+00:00",
+      "revisado_en": "2026-12-06T02:54:09.721199+00:00",
       "error": null
     },
     {
@@ -395,7 +395,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:41:32.021364+00:00",
+      "revisado_en": "2026-12-06T02:54:27.825121+00:00",
       "error": null
     },
     {
@@ -410,9 +410,9 @@
       "icono_url": "https://graph.facebook.com/telecbolivia/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "53:05",
-      "video_id": "1836211543949024",
-      "url_video": "https://www.facebook.com/telecbolivia/videos/1836211543949024/",
+      "titulo": "55:04",
+      "video_id": "2756048224854211",
+      "url_video": "https://www.facebook.com/telecbolivia/videos/2756048224854211/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -427,7 +427,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:41:50.259656+00:00",
+      "revisado_en": "2026-12-06T02:54:46.031752+00:00",
       "error": null
     },
     {
@@ -459,7 +459,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:42:08.485979+00:00",
+      "revisado_en": "2026-12-06T02:55:04.178697+00:00",
       "error": null
     },
     {
@@ -486,7 +486,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:42:26.748138+00:00",
+      "revisado_en": "2026-12-06T02:55:22.219686+00:00",
       "error": null
     },
     {
@@ -519,7 +519,7 @@
         "texto_en_directo"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:42:45.091789+00:00",
+      "revisado_en": "2026-12-06T02:55:40.955966+00:00",
       "error": null
     },
     {
@@ -551,7 +551,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:43:03.411993+00:00",
+      "revisado_en": "2026-12-06T02:55:59.183939+00:00",
       "error": null
     },
     {
@@ -578,7 +578,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:43:21.873598+00:00",
+      "revisado_en": "2026-12-06T02:56:17.457604+00:00",
       "error": null
     },
     {
@@ -604,7 +604,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:43:40.009130+00:00",
+      "revisado_en": "2026-12-06T02:56:35.605598+00:00",
       "error": null
     },
     {
@@ -636,7 +636,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:43:58.011062+00:00",
+      "revisado_en": "2026-12-06T02:56:53.518405+00:00",
       "error": null
     },
     {
@@ -668,7 +668,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:44:16.301048+00:00",
+      "revisado_en": "2026-12-06T02:57:11.739288+00:00",
       "error": null
     },
     {
@@ -683,9 +683,9 @@
       "icono_url": "https://graph.facebook.com/VictorHugoBolivia/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "54:30",
-      "video_id": "3179479665724421",
-      "url_video": "https://www.facebook.com/VictorHugoBolivia/videos/3179479665724421/",
+      "titulo": "55:48",
+      "video_id": "1777662776658118",
+      "url_video": "https://www.facebook.com/VictorHugoBolivia/videos/1777662776658118/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -700,7 +700,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:44:34.497384+00:00",
+      "revisado_en": "2026-12-06T02:57:29.779410+00:00",
       "error": null
     },
     {
@@ -732,7 +732,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:44:52.725222+00:00",
+      "revisado_en": "2026-12-06T02:57:47.920539+00:00",
       "error": null
     },
     {
@@ -759,7 +759,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:45:10.972760+00:00",
+      "revisado_en": "2026-12-06T02:58:06.085446+00:00",
       "error": null
     },
     {
@@ -791,7 +791,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:45:29.086400+00:00",
+      "revisado_en": "2026-12-06T02:58:24.123865+00:00",
       "error": null
     },
     {
@@ -818,7 +818,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:45:47.580806+00:00",
+      "revisado_en": "2026-12-06T02:58:42.255580+00:00",
       "error": null
     },
     {
@@ -850,7 +850,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:46:05.642403+00:00",
+      "revisado_en": "2026-12-06T02:59:00.362089+00:00",
       "error": null
     },
     {
@@ -883,7 +883,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:46:23.972539+00:00",
+      "revisado_en": "2026-12-06T02:59:18.516290+00:00",
       "error": null
     },
     {
@@ -909,7 +909,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:46:42.319994+00:00",
+      "revisado_en": "2026-12-06T02:59:36.725134+00:00",
       "error": null
     },
     {
@@ -941,7 +941,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:47:00.144487+00:00",
+      "revisado_en": "2026-12-06T02:59:54.458387+00:00",
       "error": null
     },
     {
@@ -967,7 +967,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:47:18.946859+00:00",
+      "revisado_en": "2026-12-06T03:00:12.609277+00:00",
       "error": null
     },
     {
@@ -994,7 +994,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:47:36.742291+00:00",
+      "revisado_en": "2026-12-06T03:00:30.358219+00:00",
       "error": null
     },
     {
@@ -1026,7 +1026,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:47:54.956234+00:00",
+      "revisado_en": "2026-12-06T03:00:48.528940+00:00",
       "error": null
     },
     {
@@ -1059,7 +1059,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-05T21:48:13.297838+00:00",
+      "revisado_en": "2026-12-06T03:01:06.929239+00:00",
       "error": null
     }
   ]
