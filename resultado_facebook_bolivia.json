@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generado_en": "2026-12-11T00:37:42.130304+00:00",
+  "generado_en": "2026-12-11T01:54:43.941546+00:00",
   "fuentes_revisadas": 308,
-  "en_vivo": 16,
+  "en_vivo": 21,
   "resultados": [
     {
       "nombre": "UNITEL",
@@ -31,7 +31,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:25:51.404704+00:00",
+      "revisado_en": "2026-12-11T01:44:29.161391+00:00",
       "error": null
     },
     {
@@ -61,7 +61,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:26:10.288385+00:00",
+      "revisado_en": "2026-12-11T01:44:47.860063+00:00",
       "error": null
     },
     {
@@ -91,7 +91,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:26:29.125641+00:00",
+      "revisado_en": "2026-12-11T01:45:07.096798+00:00",
       "error": null
     },
     {
@@ -121,7 +121,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:26:48.524072+00:00",
+      "revisado_en": "2026-12-11T01:45:26.160440+00:00",
       "error": null
     },
     {
@@ -147,7 +147,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:27:08.223899+00:00",
+      "revisado_en": "2026-12-11T01:45:44.758860+00:00",
       "error": null
     },
     {
@@ -177,7 +177,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:27:26.182255+00:00",
+      "revisado_en": "2026-12-11T01:46:02.979867+00:00",
       "error": null
     },
     {
@@ -190,24 +190,26 @@
       "tipo": "pagina",
       "identificador": "rtpbolivia",
       "icono_url": "https://graph.facebook.com/rtpbolivia/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
+      "en_vivo": true,
+      "estado": "live",
       "titulo": "RTP Bolivia",
-      "video_id": "1954278065536189",
-      "url_video": "https://www.facebook.com/100069549241506/videos/1954278065536189",
-      "confianza": 0,
-      "ruta_detectada": null,
-      "motivos": [],
-      "espectadores": null,
+      "video_id": "2211858066119735",
+      "url_video": "https://www.facebook.com/100069549241506/videos/2211858066119735",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/rtpbolivia/live/",
+      "motivos": [
+        "aria_live"
+      ],
+      "espectadores": 4900,
       "marcadores": [
         "html_is_live",
-        "html_is_live_streaming",
-        "html_is_currently_live",
         "html_broadcast_id",
-        "html_broadcast_status"
+        "html_is_live_streaming",
+        "html_broadcast_status",
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:27:44.953311+00:00",
+      "revisado_en": "2026-12-11T01:46:21.630600+00:00",
       "error": null
     },
     {
@@ -220,26 +222,26 @@
       "tipo": "pagina",
       "identificador": "patboliviahd",
       "icono_url": "https://graph.facebook.com/patboliviahd/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "2:08:02",
-      "video_id": "1160061783470618",
-      "url_video": "https://www.facebook.com/patboliviahd/videos/1160061783470618/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Pat Bolivia",
+      "video_id": "1171680042457397",
+      "url_video": "https://www.facebook.com/100064473170863/videos/1171680042457397",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/patboliviahd/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 1700,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:28:03.807415+00:00",
+      "revisado_en": "2026-12-11T01:46:38.594362+00:00",
       "error": null
     },
     {
@@ -265,7 +267,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:28:21.720213+00:00",
+      "revisado_en": "2026-12-11T01:46:53.542626+00:00",
       "error": null
     },
     {
@@ -280,25 +282,22 @@
       "icono_url": "https://graph.facebook.com/AbyaYalaTv/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1:50:36",
-      "video_id": "1819928589058812",
-      "url_video": "https://www.facebook.com/AbyaYalaTv/videos/1819928589058812/",
-      "confianza": -340,
+      "titulo": "Abya Yala Tv - Bolivia",
+      "video_id": "1522351826177581",
+      "url_video": "https://www.facebook.com/100063604887032/videos/1522351826177581",
+      "confianza": 0,
       "ruta_detectada": null,
-      "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo ",
-        "debil:🔴 en vivo"
-      ],
+      "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:28:39.335028+00:00",
+      "revisado_en": "2026-12-11T01:47:11.339780+00:00",
       "error": null
     },
     {
@@ -313,9 +312,9 @@
       "icono_url": "https://graph.facebook.com/F10HD/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "2:02:09",
-      "video_id": "29430209769968679",
-      "url_video": "https://www.facebook.com/F10HD/videos/29430209769968679/",
+      "titulo": "1:58:56",
+      "video_id": "1696430431918727",
+      "url_video": "https://www.facebook.com/F10HD/videos/1696430431918727/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -330,7 +329,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:28:57.407549+00:00",
+      "revisado_en": "2026-12-11T01:47:30.714335+00:00",
       "error": null
     },
     {
@@ -343,27 +342,26 @@
       "tipo": "pagina",
       "identificador": "canalpalenquetv",
       "icono_url": "https://graph.facebook.com/canalpalenquetv/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "55:03",
-      "video_id": "996188509853444",
-      "url_video": "https://www.facebook.com/canalpalenquetv/videos/996188509853444/",
-      "confianza": -340,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Palenque TV 6.1",
+      "video_id": "1850265799639098",
+      "url_video": "https://www.facebook.com/100064945260159/videos/1850265799639098",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/canalpalenquetv/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo ",
-        "debil:\nen vivo\n"
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 9200,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:29:15.401559+00:00",
+      "revisado_en": "2026-12-11T01:47:48.637046+00:00",
       "error": null
     },
     {
@@ -395,7 +393,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:29:33.545808+00:00",
+      "revisado_en": "2026-12-11T01:48:03.288514+00:00",
       "error": null
     },
     {
@@ -410,9 +408,9 @@
       "icono_url": "https://graph.facebook.com/telecbolivia/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1:03:05",
-      "video_id": "4116636528638755",
-      "url_video": "https://www.facebook.com/telecbolivia/videos/4116636528638755/",
+      "titulo": "1:04:51",
+      "video_id": "1213265171261223",
+      "url_video": "https://www.facebook.com/telecbolivia/videos/1213265171261223/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -427,7 +425,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:29:51.368521+00:00",
+      "revisado_en": "2026-12-11T01:48:21.173512+00:00",
       "error": null
     },
     {
@@ -442,9 +440,9 @@
       "icono_url": "https://graph.facebook.com/UnivalleTelevision/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "🔴 #TerminalDeBuses || BLOQUEOS AÚN CONDICIONAN LAS SALIDAS INTERDEPARTAMENTALES",
-      "video_id": "27397410873289871",
-      "url_video": "https://www.facebook.com/UnivalleTelevision/videos/27397410873289871/",
+      "titulo": "#Cochabamba || TELEFÉRICO DEL CRISTO DE LA CONCORDIA AMPLÍA SUS HORARIOS HASTA LA MEDIANOCHE",
+      "video_id": "1171319785480441",
+      "url_video": "https://www.facebook.com/UnivalleTelevision/videos/1171319785480441/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -459,7 +457,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:30:09.296541+00:00",
+      "revisado_en": "2026-12-11T01:48:39.149069+00:00",
       "error": null
     },
     {
@@ -486,7 +484,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:30:27.190095+00:00",
+      "revisado_en": "2026-12-11T01:48:56.991137+00:00",
       "error": null
     },
     {
@@ -501,9 +499,9 @@
       "icono_url": "https://graph.facebook.com/RadioFidesBolivia/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "59:22",
-      "video_id": "4683214348667462",
-      "url_video": "https://www.facebook.com/RadioFidesBolivia/videos/4683214348667462/",
+      "titulo": "3:48:35",
+      "video_id": "2574996912980391",
+      "url_video": "https://www.facebook.com/RadioFidesBolivia/videos/2574996912980391/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -519,7 +517,7 @@
         "texto_en_directo"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:30:45.007077+00:00",
+      "revisado_en": "2026-12-11T01:49:14.818394+00:00",
       "error": null
     },
     {
@@ -532,26 +530,27 @@
       "tipo": "pagina",
       "identificador": "GrupoELDEBER",
       "icono_url": "https://graph.facebook.com/GrupoELDEBER/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "55:26",
-      "video_id": "2254082275170491",
-      "url_video": "https://www.facebook.com/GrupoELDEBER/videos/2254082275170491/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "EL DEBER",
+      "video_id": "1207645498580709",
+      "url_video": "https://www.facebook.com/100064353956929/videos/1207645498580709",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/GrupoELDEBER/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 12000,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
-        "html_is_currently_live"
+        "html_broadcast_status",
+        "html_is_currently_live",
+        "texto_en_directo"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:31:02.982240+00:00",
+      "revisado_en": "2026-12-11T01:49:32.651569+00:00",
       "error": null
     },
     {
@@ -578,7 +577,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:31:21.190080+00:00",
+      "revisado_en": "2026-12-11T01:49:47.501335+00:00",
       "error": null
     },
     {
@@ -604,7 +603,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:31:39.047423+00:00",
+      "revisado_en": "2026-12-11T01:50:05.392060+00:00",
       "error": null
     },
     {
@@ -619,9 +618,9 @@
       "icono_url": "https://graph.facebook.com/livemoisesvelascorodriguez/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "2:01:52",
-      "video_id": "1148657371310673",
-      "url_video": "https://www.facebook.com/livemoisesvelascorodriguez/videos/1148657371310673/",
+      "titulo": "2:34:46",
+      "video_id": "1478076527831887",
+      "url_video": "https://www.facebook.com/livemoisesvelascorodriguez/videos/1478076527831887/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -636,7 +635,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:31:56.611153+00:00",
+      "revisado_en": "2026-12-11T01:50:22.915398+00:00",
       "error": null
     },
     {
@@ -651,9 +650,9 @@
       "icono_url": null,
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "4:38:20",
-      "video_id": "1190448410200482",
-      "url_video": "https://www.facebook.com/100083098042355/videos/1190448410200482/",
+      "titulo": "1:13:39",
+      "video_id": "2189711555750549",
+      "url_video": "https://www.facebook.com/100083098042355/videos/2189711555750549/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -668,7 +667,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:32:14.575571+00:00",
+      "revisado_en": "2026-12-11T01:50:40.822201+00:00",
       "error": null
     },
     {
@@ -681,26 +680,26 @@
       "tipo": "pagina",
       "identificador": "VictorHugoBolivia",
       "icono_url": "https://graph.facebook.com/VictorHugoBolivia/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "55:01",
-      "video_id": "1852216566023331",
-      "url_video": "https://www.facebook.com/VictorHugoBolivia/videos/1852216566023331/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Te Lo Cuenta Víctor Hugo",
+      "video_id": "4202328670068219",
+      "url_video": "https://www.facebook.com/100064450762363/videos/4202328670068219",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/VictorHugoBolivia/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 59000,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:32:32.485621+00:00",
+      "revisado_en": "2026-12-11T01:50:58.687551+00:00",
       "error": null
     },
     {
@@ -715,9 +714,9 @@
       "icono_url": "https://graph.facebook.com/TeleEstrellaHDBolivia/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "56:15",
-      "video_id": "4666549733672771",
-      "url_video": "https://www.facebook.com/TeleEstrellaHDBolivia/videos/4666549733672771/",
+      "titulo": "55:48",
+      "video_id": "1761698975568055",
+      "url_video": "https://www.facebook.com/TeleEstrellaHDBolivia/videos/1761698975568055/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -732,7 +731,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:32:50.356680+00:00",
+      "revisado_en": "2026-12-11T01:51:14.232692+00:00",
       "error": null
     },
     {
@@ -759,7 +758,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:33:08.648800+00:00",
+      "revisado_en": "2026-12-11T01:51:32.109927+00:00",
       "error": null
     },
     {
@@ -774,9 +773,9 @@
       "icono_url": "https://graph.facebook.com/FapTvBolivia/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "49:07",
-      "video_id": "3893611120781015",
-      "url_video": "https://www.facebook.com/FapTvBolivia/videos/3893611120781015/",
+      "titulo": "FAP NOTICIAS EDICION CENTRAL",
+      "video_id": "1199645552722940",
+      "url_video": "https://www.facebook.com/FapTvBolivia/videos/1199645552722940/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -791,7 +790,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:33:26.632753+00:00",
+      "revisado_en": "2026-12-11T01:51:49.936782+00:00",
       "error": null
     },
     {
@@ -818,7 +817,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:33:44.485270+00:00",
+      "revisado_en": "2026-12-11T01:52:07.860824+00:00",
       "error": null
     },
     {
@@ -833,9 +832,9 @@
       "icono_url": null,
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1:07:39",
-      "video_id": "1116163538066698",
-      "url_video": "https://www.facebook.com/100080287069606/videos/1116163538066698/",
+      "titulo": "16:43",
+      "video_id": "2215102419390801",
+      "url_video": "https://www.facebook.com/100080287069606/videos/2215102419390801/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -850,7 +849,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:34:02.270489+00:00",
+      "revisado_en": "2026-12-11T01:52:25.702593+00:00",
       "error": null
     },
     {
@@ -883,7 +882,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:34:20.012248+00:00",
+      "revisado_en": "2026-12-11T01:52:43.566846+00:00",
       "error": null
     },
     {
@@ -909,7 +908,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:34:37.861578+00:00",
+      "revisado_en": "2026-12-11T01:53:01.441435+00:00",
       "error": null
     },
     {
@@ -941,7 +940,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:34:55.596905+00:00",
+      "revisado_en": "2026-12-11T01:53:18.931052+00:00",
       "error": null
     },
     {
@@ -967,7 +966,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:35:13.491734+00:00",
+      "revisado_en": "2026-12-11T01:53:36.952236+00:00",
       "error": null
     },
     {
@@ -994,7 +993,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:35:30.941334+00:00",
+      "revisado_en": "2026-12-11T01:53:54.411854+00:00",
       "error": null
     },
     {
@@ -1026,7 +1025,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:35:48.781790+00:00",
+      "revisado_en": "2026-12-11T01:54:12.249964+00:00",
       "error": null
     },
     {
@@ -1041,9 +1040,9 @@
       "icono_url": "https://graph.facebook.com/canal13tvvision/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "TELEPAIS CENTRAL",
-      "video_id": "1822099469038567",
-      "url_video": "https://www.facebook.com/canal13tvvision/videos/1822099469038567/",
+      "titulo": "14:51",
+      "video_id": "2299298950987610",
+      "url_video": "https://www.facebook.com/canal13tvvision/videos/2299298950987610/",
       "confianza": -340,
       "ruta_detectada": null,
       "motivos": [
@@ -1059,7 +1058,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:36:06.659874+00:00",
+      "revisado_en": "2026-12-11T01:54:30.208875+00:00",
       "error": null
     },
     {
