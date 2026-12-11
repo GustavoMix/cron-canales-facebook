@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generado_en": "2026-12-10T21:21:12.560390+00:00",
+  "generado_en": "2026-12-11T11:11:43.927859+00:00",
   "fuentes_revisadas": 35,
-  "en_vivo": 5,
+  "en_vivo": 3,
   "resultados": [
     {
       "nombre": "Tele Bolivia",
@@ -33,7 +33,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:10:59.043879+00:00",
+      "revisado_en": "2026-12-11T11:00:41.185166+00:00",
       "error": null
     },
     {
@@ -46,24 +46,26 @@
       "tipo": "pagina",
       "identificador": "TvSucreUSFX",
       "icono_url": "https://graph.facebook.com/TvSucreUSFX/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
+      "en_vivo": true,
+      "estado": "live",
       "titulo": "Televisión Universitaria - SUCRE",
-      "video_id": "1133509919474907",
-      "url_video": "https://www.facebook.com/100064156385235/videos/1133509919474907",
-      "confianza": 0,
-      "ruta_detectada": null,
-      "motivos": [],
-      "espectadores": null,
+      "video_id": "3365767700296764",
+      "url_video": "https://www.facebook.com/100064156385235/videos/3365767700296764",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/TvSucreUSFX/live/",
+      "motivos": [
+        "aria_live"
+      ],
+      "espectadores": 9000,
       "marcadores": [
         "html_is_live",
-        "html_is_live_streaming",
-        "html_is_currently_live",
         "html_broadcast_id",
-        "html_broadcast_status"
+        "html_is_live_streaming",
+        "html_broadcast_status",
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:11:17.802255+00:00",
+      "revisado_en": "2026-12-11T11:01:01.163059+00:00",
       "error": null
     },
     {
@@ -75,7 +77,7 @@
       "url_fuente": "https://www.facebook.com/BoliviaTVChuquisaca/",
       "tipo": "pagina",
       "identificador": "BoliviaTVChuquisaca",
-      "icono_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/BTV_logo_2026.png/500px-BTV_logo_2026.png",
+      "icono_url": "https://www.logotypes101.com/logos/561/02A9637B7F31010BDA6DFE5980C171EC/btv.png",
       "en_vivo": false,
       "estado": "offline",
       "titulo": null,
@@ -89,7 +91,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:11:36.559030+00:00",
+      "revisado_en": "2026-12-11T11:01:16.738341+00:00",
       "error": null
     },
     {
@@ -115,7 +117,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:11:54.463362+00:00",
+      "revisado_en": "2026-12-11T11:01:34.945502+00:00",
       "error": null
     },
     {
@@ -128,26 +130,24 @@
       "tipo": "pagina",
       "identificador": "100063998112308",
       "icono_url": null,
-      "en_vivo": true,
-      "estado": "live",
+      "en_vivo": false,
+      "estado": "offline",
       "titulo": "PLUS TLT Tarija",
-      "video_id": "1753556126379205",
-      "url_video": "https://www.facebook.com/100063998112308/videos/1753556126379205",
-      "confianza": 100,
-      "ruta_detectada": "https://www.facebook.com/100063998112308/live/",
-      "motivos": [
-        "aria_live"
-      ],
-      "espectadores": 1400,
+      "video_id": "2405253250241431",
+      "url_video": "https://www.facebook.com/100063998112308/videos/2405253250241431",
+      "confianza": 0,
+      "ruta_detectada": null,
+      "motivos": [],
+      "espectadores": null,
       "marcadores": [
         "html_is_live",
-        "html_broadcast_id",
         "html_is_live_streaming",
-        "html_broadcast_status",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:12:11.873076+00:00",
+      "revisado_en": "2026-12-11T11:01:52.572266+00:00",
       "error": null
     },
     {
@@ -173,7 +173,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:12:26.500144+00:00",
+      "revisado_en": "2026-12-11T11:02:12.374472+00:00",
       "error": null
     },
     {
@@ -203,7 +203,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:12:43.865823+00:00",
+      "revisado_en": "2026-12-11T11:02:30.870415+00:00",
       "error": null
     },
     {
@@ -233,7 +233,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:13:02.578722+00:00",
+      "revisado_en": "2026-12-11T11:02:50.630080+00:00",
       "error": null
     },
     {
@@ -248,24 +248,22 @@
       "icono_url": "https://graph.facebook.com/BENITVTRINIDAD/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1:00:05",
-      "video_id": "1493679019392494",
-      "url_video": "https://www.facebook.com/BENITVTRINIDAD/videos/1493679019392494/",
-      "confianza": -370,
+      "titulo": "Beni Tv",
+      "video_id": "1466384945657673",
+      "url_video": "https://www.facebook.com/100063476355377/videos/1466384945657673",
+      "confianza": 0,
       "ruta_detectada": null,
-      "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
-      ],
+      "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:13:22.693008+00:00",
+      "revisado_en": "2026-12-11T11:03:11.932204+00:00",
       "error": null
     },
     {
@@ -292,7 +290,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:13:40.535722+00:00",
+      "revisado_en": "2026-12-11T11:03:33.237071+00:00",
       "error": null
     },
     {
@@ -318,7 +316,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:13:58.510663+00:00",
+      "revisado_en": "2026-12-11T11:03:52.444110+00:00",
       "error": null
     },
     {
@@ -350,7 +348,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:14:16.091717+00:00",
+      "revisado_en": "2026-12-11T11:04:10.076210+00:00",
       "error": null
     },
     {
@@ -382,7 +380,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:14:33.956597+00:00",
+      "revisado_en": "2026-12-11T11:04:29.207061+00:00",
       "error": null
     },
     {
@@ -395,26 +393,26 @@
       "tipo": "pagina",
       "identificador": "UNITELPANDO11",
       "icono_url": "https://graph.facebook.com/UNITELPANDO11/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "43:48",
-      "video_id": "2904143709956281",
-      "url_video": "https://www.facebook.com/UNITELPANDO11/videos/2904143709956281/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "UNITEL Pando",
+      "video_id": "1477684477127505",
+      "url_video": "https://www.facebook.com/100063968802070/videos/1477684477127505",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/UNITELPANDO11/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 15000,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:14:51.774388+00:00",
+      "revisado_en": "2026-12-11T11:04:48.416091+00:00",
       "error": null
     },
     {
@@ -429,9 +427,9 @@
       "icono_url": "https://graph.facebook.com/TVUCanal21/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1:02:24",
-      "video_id": "1112911498376080",
-      "url_video": "https://www.facebook.com/TVUCanal21/videos/1112911498376080/",
+      "titulo": "1:21:48",
+      "video_id": "2362581057918475",
+      "url_video": "https://www.facebook.com/TVUCanal21/videos/2362581057918475/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -446,7 +444,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:15:09.614345+00:00",
+      "revisado_en": "2026-12-11T11:05:08.273640+00:00",
       "error": null
     },
     {
@@ -473,7 +471,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:15:27.453795+00:00",
+      "revisado_en": "2026-12-11T11:05:27.202541+00:00",
       "error": null
     },
     {
@@ -501,7 +499,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:15:45.281479+00:00",
+      "revisado_en": "2026-12-11T11:05:46.120906+00:00",
       "error": null
     },
     {
@@ -528,7 +526,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:16:04.048359+00:00",
+      "revisado_en": "2026-12-11T11:06:05.474611+00:00",
       "error": null
     },
     {
@@ -555,7 +553,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:16:22.800042+00:00",
+      "revisado_en": "2026-12-11T11:06:24.404176+00:00",
       "error": null
     },
     {
@@ -570,9 +568,9 @@
       "icono_url": "https://graph.facebook.com/RadioKawsachunCoca/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1,4 mil visualizaciones",
-      "video_id": "1734191685002048",
-      "url_video": "https://www.facebook.com/RadioKawsachunCoca/videos/1734191685002048/",
+      "titulo": "1:38:44",
+      "video_id": "1509158997834168",
+      "url_video": "https://www.facebook.com/RadioKawsachunCoca/videos/1509158997834168/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -587,7 +585,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:16:40.738581+00:00",
+      "revisado_en": "2026-12-11T11:06:43.432674+00:00",
       "error": null
     },
     {
@@ -619,7 +617,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:16:59.521789+00:00",
+      "revisado_en": "2026-12-11T11:07:02.146925+00:00",
       "error": null
     },
     {
@@ -632,26 +630,26 @@
       "tipo": "pagina",
       "identificador": "RadioOriental96.1",
       "icono_url": "https://graph.facebook.com/RadioOriental96.1/picture?type=large",
-      "en_vivo": true,
-      "estado": "live",
-      "titulo": "Radio Oriental Fm 96.1",
+      "en_vivo": false,
+      "estado": "offline",
+      "titulo": "1:57:42",
       "video_id": "2563564840833651",
-      "url_video": "https://www.facebook.com/100064742254928/videos/2563564840833651",
-      "confianza": 100,
-      "ruta_detectada": "https://www.facebook.com/RadioOriental96.1/live/",
+      "url_video": "https://www.facebook.com/RadioOriental96.1/videos/2563564840833651/",
+      "confianza": -370,
+      "ruta_detectada": null,
       "motivos": [
-        "aria_live"
+        "pasado:en vivo anteriores",
+        "pasado:vivo anteriores",
+        "debil: en vivo "
       ],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
-        "html_broadcast_id",
         "html_is_live_streaming",
-        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:17:17.473128+00:00",
+      "revisado_en": "2026-12-11T11:07:20.880224+00:00",
       "error": null
     },
     {
@@ -666,9 +664,9 @@
       "icono_url": "https://graph.facebook.com/RadioSantaCruzB/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1:01:21",
-      "video_id": "1483953920578722",
-      "url_video": "https://www.facebook.com/RadioSantaCruzB/videos/1483953920578722/",
+      "titulo": "46:37",
+      "video_id": "29885834431040279",
+      "url_video": "https://www.facebook.com/RadioSantaCruzB/videos/29885834431040279/",
       "confianza": -340,
       "ruta_detectada": null,
       "motivos": [
@@ -684,7 +682,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:17:33.029674+00:00",
+      "revisado_en": "2026-12-11T11:07:39.632864+00:00",
       "error": null
     },
     {
@@ -712,7 +710,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:17:51.310007+00:00",
+      "revisado_en": "2026-12-11T11:07:58.995353+00:00",
       "error": null
     },
     {
@@ -744,7 +742,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:18:09.852742+00:00",
+      "revisado_en": "2026-12-11T11:08:18.390477+00:00",
       "error": null
     },
     {
@@ -757,26 +755,26 @@
       "tipo": "pagina",
       "identificador": "radioaclopotosi",
       "icono_url": "https://graph.facebook.com/radioaclopotosi/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "53:57",
-      "video_id": "1510539264476482",
-      "url_video": "https://www.facebook.com/radioaclopotosi/videos/1510539264476482/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Radio ACLO Potosí",
+      "video_id": "1508933297856039",
+      "url_video": "https://www.facebook.com/100063564669719/videos/1508933297856039",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/radioaclopotosi/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 29000,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:18:27.638204+00:00",
+      "revisado_en": "2026-12-11T11:08:37.444585+00:00",
       "error": null
     },
     {
@@ -803,7 +801,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:18:45.545188+00:00",
+      "revisado_en": "2026-12-11T11:08:53.962748+00:00",
       "error": null
     },
     {
@@ -816,26 +814,27 @@
       "tipo": "pagina",
       "identificador": "AcloChaco",
       "icono_url": "https://graph.facebook.com/AcloChaco/picture?type=large",
-      "en_vivo": true,
-      "estado": "live",
-      "titulo": "RADIO ACLO CHACO",
-      "video_id": "1466554365632982",
-      "url_video": "https://www.facebook.com/100064320330101/videos/1466554365632982",
-      "confianza": 100,
-      "ruta_detectada": "https://www.facebook.com/AcloChaco/live/",
+      "en_vivo": false,
+      "estado": "offline",
+      "titulo": "50:42",
+      "video_id": "1101786076153453",
+      "url_video": "https://www.facebook.com/AcloChaco/videos/1101786076153453/",
+      "confianza": -340,
+      "ruta_detectada": null,
       "motivos": [
-        "aria_live"
+        "pasado:en vivo anteriores",
+        "pasado:vivo anteriores",
+        "debil: en vivo ",
+        "debil:\nen vivo\n"
       ],
-      "espectadores": 2000,
+      "espectadores": null,
       "marcadores": [
         "html_is_live",
-        "html_broadcast_id",
         "html_is_live_streaming",
-        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:19:03.365378+00:00",
+      "revisado_en": "2026-12-11T11:09:20.708692+00:00",
       "error": null
     },
     {
@@ -848,26 +847,26 @@
       "tipo": "pagina",
       "identificador": "100064301191042",
       "icono_url": null,
-      "en_vivo": true,
-      "estado": "live",
-      "titulo": "Radio ACLO Tarija",
-      "video_id": "2255305012032118",
-      "url_video": "https://www.facebook.com/100064301191042/videos/2255305012032118",
-      "confianza": 100,
-      "ruta_detectada": "https://www.facebook.com/100064301191042/live/",
+      "en_vivo": false,
+      "estado": "offline",
+      "titulo": "37:14",
+      "video_id": "1172809365299826",
+      "url_video": "https://www.facebook.com/100064301191042/videos/1172809365299826/",
+      "confianza": -370,
+      "ruta_detectada": null,
       "motivos": [
-        "aria_live"
+        "pasado:en vivo anteriores",
+        "pasado:vivo anteriores",
+        "debil: en vivo "
       ],
-      "espectadores": 2500,
+      "espectadores": null,
       "marcadores": [
         "html_is_live",
-        "html_broadcast_id",
         "html_is_live_streaming",
-        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:19:19.079543+00:00",
+      "revisado_en": "2026-12-11T11:09:39.799923+00:00",
       "error": null
     },
     {
@@ -894,7 +893,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:19:34.671307+00:00",
+      "revisado_en": "2026-12-11T11:09:58.606603+00:00",
       "error": null
     },
     {
@@ -922,7 +921,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:19:52.502823+00:00",
+      "revisado_en": "2026-12-11T11:10:17.478798+00:00",
       "error": null
     },
     {
@@ -948,7 +947,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:20:11.130845+00:00",
+      "revisado_en": "2026-12-11T11:10:36.868303+00:00",
       "error": null
     },
     {
@@ -963,9 +962,9 @@
       "icono_url": "https://graph.facebook.com/Pio12Cbba/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1:10:55",
-      "video_id": "1164689093192076",
-      "url_video": "https://www.facebook.com/Pio12Cbba/videos/1164689093192076/",
+      "titulo": "56:53",
+      "video_id": "2576867436152617",
+      "url_video": "https://www.facebook.com/Pio12Cbba/videos/2576867436152617/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -981,7 +980,7 @@
         "texto_en_directo"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:20:28.570122+00:00",
+      "revisado_en": "2026-12-11T11:10:54.551431+00:00",
       "error": null
     },
     {
@@ -1008,7 +1007,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:20:46.707306+00:00",
+      "revisado_en": "2026-12-11T11:11:13.629216+00:00",
       "error": null
     },
     {
@@ -1021,26 +1020,26 @@
       "tipo": "pagina",
       "identificador": "radiocompanera106.3",
       "icono_url": "https://graph.facebook.com/radiocompanera106.3/picture?type=large",
-      "en_vivo": true,
-      "estado": "live",
-      "titulo": "Radio Compañera 106.3",
+      "en_vivo": false,
+      "estado": "offline",
+      "titulo": "1:16:35",
       "video_id": "1484307773052214",
-      "url_video": "https://www.facebook.com/100063647768187/videos/1484307773052214",
-      "confianza": 100,
-      "ruta_detectada": "https://www.facebook.com/radiocompanera106.3/live/",
+      "url_video": "https://www.facebook.com/radiocompanera106.3/videos/1484307773052214/",
+      "confianza": -370,
+      "ruta_detectada": null,
       "motivos": [
-        "aria_live"
+        "pasado:en vivo anteriores",
+        "pasado:vivo anteriores",
+        "debil: en vivo "
       ],
-      "espectadores": 14000,
+      "espectadores": null,
       "marcadores": [
         "html_is_live",
-        "html_broadcast_id",
         "html_is_live_streaming",
-        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T21:21:04.924742+00:00",
+      "revisado_en": "2026-12-11T11:11:32.881172+00:00",
       "error": null
     }
   ]
