@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generado_en": "2026-12-10T08:29:00.843507+00:00",
+  "generado_en": "2026-12-11T02:11:54.828872+00:00",
   "fuentes_revisadas": 34,
-  "en_vivo": 0,
+  "en_vivo": 4,
   "resultados": [
     {
       "nombre": "Telemundo (Teledoce)",
@@ -17,8 +17,8 @@
       "en_vivo": false,
       "estado": "offline",
       "titulo": "Telemundo",
-      "video_id": "1473672030875145",
-      "url_video": "https://www.facebook.com/100064478240768/videos/1473672030875145",
+      "video_id": "1531396198804851",
+      "url_video": "https://www.facebook.com/100064478240768/videos/1531396198804851",
       "confianza": 0,
       "ruta_detectada": null,
       "motivos": [],
@@ -31,7 +31,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:18:36.111959+00:00",
+      "revisado_en": "2026-12-11T02:01:41.402278+00:00",
       "error": null
     },
     {
@@ -44,24 +44,26 @@
       "tipo": "pagina",
       "identificador": "cdn.com.do",
       "icono_url": "https://graph.facebook.com/cdn.com.do/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
+      "en_vivo": true,
+      "estado": "live",
       "titulo": "CDN 37",
-      "video_id": "2981044365604674",
-      "url_video": "https://www.facebook.com/100064283455585/videos/2981044365604674",
-      "confianza": 0,
-      "ruta_detectada": null,
-      "motivos": [],
-      "espectadores": null,
+      "video_id": "4645714895658714",
+      "url_video": "https://www.facebook.com/100064283455585/videos/4645714895658714",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/cdn.com.do/live/",
+      "motivos": [
+        "aria_live"
+      ],
+      "espectadores": 1000,
       "marcadores": [
         "html_is_live",
-        "html_is_live_streaming",
-        "html_is_currently_live",
         "html_broadcast_id",
-        "html_broadcast_status"
+        "html_is_live_streaming",
+        "html_broadcast_status",
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:18:55.279501+00:00",
+      "revisado_en": "2026-12-11T02:02:01.257740+00:00",
       "error": null
     },
     {
@@ -91,7 +93,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:19:14.612698+00:00",
+      "revisado_en": "2026-12-11T02:02:16.287417+00:00",
       "error": null
     },
     {
@@ -121,7 +123,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:19:33.821654+00:00",
+      "revisado_en": "2026-12-11T02:02:35.610839+00:00",
       "error": null
     },
     {
@@ -137,8 +139,8 @@
       "en_vivo": false,
       "estado": "offline",
       "titulo": "Administradora Boliviana de Carreteras",
-      "video_id": "1199636109298827",
-      "url_video": "https://www.facebook.com/100064395380966/videos/1199636109298827",
+      "video_id": "2078886192814380",
+      "url_video": "https://www.facebook.com/100064395380966/videos/2078886192814380",
       "confianza": 0,
       "ruta_detectada": null,
       "motivos": [],
@@ -151,7 +153,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:19:53.188653+00:00",
+      "revisado_en": "2026-12-11T02:02:56.759342+00:00",
       "error": null
     },
     {
@@ -181,7 +183,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:20:19.832828+00:00",
+      "revisado_en": "2026-12-11T02:03:15.928466+00:00",
       "error": null
     },
     {
@@ -211,7 +213,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:20:38.780334+00:00",
+      "revisado_en": "2026-12-11T02:03:35.639837+00:00",
       "error": null
     },
     {
@@ -237,7 +239,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:20:59.321240+00:00",
+      "revisado_en": "2026-12-11T02:03:55.834621+00:00",
       "error": null
     },
     {
@@ -252,22 +254,19 @@
       "icono_url": "https://graph.facebook.com/AMUNLaPaz/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "Agencia Municipal de Noticias",
-      "video_id": "1507601801248015",
-      "url_video": "https://www.facebook.com/100064127555592/videos/1507601801248015",
-      "confianza": 0,
+      "titulo": null,
+      "video_id": null,
+      "url_video": null,
+      "confianza": null,
       "ruta_detectada": null,
       "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
-        "html_is_currently_live",
-        "html_broadcast_id",
-        "html_is_live_streaming",
-        "html_broadcast_status"
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:21:17.189115+00:00",
+      "revisado_en": "2026-12-11T02:04:13.324422+00:00",
       "error": null
     },
     {
@@ -282,9 +281,9 @@
       "icono_url": "https://graph.facebook.com/gobernaciondelapaz/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "17:01",
-      "video_id": "1458695313102245",
-      "url_video": "https://www.facebook.com/gobernaciondelapaz/videos/1458695313102245/",
+      "titulo": "1,6 mil visualizaciones",
+      "video_id": "1821822713284325",
+      "url_video": "https://www.facebook.com/gobernaciondelapaz/videos/1821822713284325/",
       "confianza": -340,
       "ruta_detectada": null,
       "motivos": [
@@ -300,7 +299,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:21:36.063754+00:00",
+      "revisado_en": "2026-12-11T02:04:31.394443+00:00",
       "error": null
     },
     {
@@ -313,26 +312,26 @@
       "tipo": "pagina",
       "identificador": "ElAltoAlcaldia",
       "icono_url": "https://graph.facebook.com/ElAltoAlcaldia/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "12:06",
-      "video_id": "2140971776623526",
-      "url_video": "https://www.facebook.com/ElAltoAlcaldia/videos/2140971776623526/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Gobierno Autónomo Municipal de El Alto",
+      "video_id": "1035385426282126",
+      "url_video": "https://www.facebook.com/100069139572852/videos/1035385426282126",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/ElAltoAlcaldia/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 6300,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:21:54.218583+00:00",
+      "revisado_en": "2026-12-11T02:04:49.532150+00:00",
       "error": null
     },
     {
@@ -358,7 +357,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:22:12.378320+00:00",
+      "revisado_en": "2026-12-11T02:05:06.084604+00:00",
       "error": null
     },
     {
@@ -373,9 +372,9 @@
       "icono_url": "https://graph.facebook.com/GobernacionDeCochabamba/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "42:10",
-      "video_id": "983530187911007",
-      "url_video": "https://www.facebook.com/GobernacionDeCochabamba/videos/983530187911007/",
+      "titulo": "1,3 mil visualizaciones",
+      "video_id": "1871721911128747",
+      "url_video": "https://www.facebook.com/GobernacionDeCochabamba/videos/1871721911128747/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -390,7 +389,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:22:30.040682+00:00",
+      "revisado_en": "2026-12-11T02:05:23.726677+00:00",
       "error": null
     },
     {
@@ -417,7 +416,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:22:48.215255+00:00",
+      "revisado_en": "2026-12-11T02:05:41.939312+00:00",
       "error": null
     },
     {
@@ -432,9 +431,9 @@
       "icono_url": "https://graph.facebook.com/PoliciaBolivianaCochabamba/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "7,5 mil visualizaciones",
-      "video_id": "2337305706811663",
-      "url_video": "https://www.facebook.com/PoliciaBolivianaCochabamba/videos/2337305706811663/",
+      "titulo": "2,3 mil visualizaciones",
+      "video_id": "4819733184937002",
+      "url_video": "https://www.facebook.com/PoliciaBolivianaCochabamba/videos/4819733184937002/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -449,7 +448,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:23:06.152926+00:00",
+      "revisado_en": "2026-12-11T02:06:00.057427+00:00",
       "error": null
     },
     {
@@ -476,7 +475,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:23:24.341201+00:00",
+      "revisado_en": "2026-12-11T02:06:19.271447+00:00",
       "error": null
     },
     {
@@ -504,7 +503,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:23:42.432787+00:00",
+      "revisado_en": "2026-12-11T02:06:37.773061+00:00",
       "error": null
     },
     {
@@ -531,7 +530,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:24:00.392109+00:00",
+      "revisado_en": "2026-12-11T02:06:56.119788+00:00",
       "error": null
     },
     {
@@ -546,9 +545,9 @@
       "icono_url": "https://graph.facebook.com/GobSantaCruz/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "37:11",
-      "video_id": "1123476150707648",
-      "url_video": "https://www.facebook.com/GobSantaCruz/videos/1123476150707648/",
+      "titulo": "17:16",
+      "video_id": "1453411153537582",
+      "url_video": "https://www.facebook.com/GobSantaCruz/videos/1453411153537582/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -563,7 +562,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:24:18.390329+00:00",
+      "revisado_en": "2026-12-11T02:07:14.122313+00:00",
       "error": null
     },
     {
@@ -595,7 +594,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:24:36.597267+00:00",
+      "revisado_en": "2026-12-11T02:07:32.543648+00:00",
       "error": null
     },
     {
@@ -610,9 +609,9 @@
       "icono_url": "https://graph.facebook.com/FidesTV/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "59:22",
-      "video_id": "1054327011062782",
-      "url_video": "https://www.facebook.com/FidesTV/videos/1054327011062782/",
+      "titulo": "3:48:35",
+      "video_id": "1804403894005456",
+      "url_video": "https://www.facebook.com/FidesTV/videos/1804403894005456/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -628,7 +627,7 @@
         "texto_en_directo"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:24:54.789777+00:00",
+      "revisado_en": "2026-12-11T02:07:50.902485+00:00",
       "error": null
     },
     {
@@ -641,26 +640,26 @@
       "tipo": "pagina",
       "identificador": "eldeberradio",
       "icono_url": "https://graph.facebook.com/eldeberradio/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "55:26",
-      "video_id": "1486966870224892",
-      "url_video": "https://www.facebook.com/eldeberradio/videos/1486966870224892/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "El Deber Radio",
+      "video_id": "1150471161072868",
+      "url_video": "https://www.facebook.com/100072454578597/videos/1150471161072868",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/eldeberradio/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 7300,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:25:12.912881+00:00",
+      "revisado_en": "2026-12-11T02:08:09.998763+00:00",
       "error": null
     },
     {
@@ -675,9 +674,9 @@
       "icono_url": "https://graph.facebook.com/radiofidescb/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1:00:06",
-      "video_id": "30274963935437981",
-      "url_video": "https://www.facebook.com/radiofidescb/videos/30274963935437981/",
+      "titulo": "1:02:32",
+      "video_id": "1188161390428891",
+      "url_video": "https://www.facebook.com/radiofidescb/videos/1188161390428891/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -692,7 +691,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:25:31.064831+00:00",
+      "revisado_en": "2026-12-11T02:08:27.636027+00:00",
       "error": null
     },
     {
@@ -724,7 +723,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:25:49.149294+00:00",
+      "revisado_en": "2026-12-11T02:08:46.104977+00:00",
       "error": null
     },
     {
@@ -751,7 +750,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:26:07.264031+00:00",
+      "revisado_en": "2026-12-11T02:09:04.233859+00:00",
       "error": null
     },
     {
@@ -783,7 +782,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:26:25.569506+00:00",
+      "revisado_en": "2026-12-11T02:09:22.521058+00:00",
       "error": null
     },
     {
@@ -809,7 +808,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:26:43.579589+00:00",
+      "revisado_en": "2026-12-11T02:09:40.738770+00:00",
       "error": null
     },
     {
@@ -824,9 +823,9 @@
       "icono_url": "https://graph.facebook.com/gobiernomunicipaldepotosi/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1:34:01",
-      "video_id": "1683721966813011",
-      "url_video": "https://www.facebook.com/gobiernomunicipaldepotosi/videos/1683721966813011/",
+      "titulo": "36:20",
+      "video_id": "1975096737139706",
+      "url_video": "https://www.facebook.com/gobiernomunicipaldepotosi/videos/1975096737139706/",
       "confianza": -340,
       "ruta_detectada": null,
       "motivos": [
@@ -842,7 +841,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:27:01.336662+00:00",
+      "revisado_en": "2026-12-11T02:09:58.419924+00:00",
       "error": null
     },
     {
@@ -857,9 +856,9 @@
       "icono_url": "https://graph.facebook.com/GobChuquisaca/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "52:17",
-      "video_id": "1895400648296350",
-      "url_video": "https://www.facebook.com/GobChuquisaca/videos/1895400648296350/",
+      "titulo": "1:34:00",
+      "video_id": "1844442416885384",
+      "url_video": "https://www.facebook.com/GobChuquisaca/videos/1844442416885384/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -874,7 +873,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:27:19.588622+00:00",
+      "revisado_en": "2026-12-11T02:10:16.959556+00:00",
       "error": null
     },
     {
@@ -887,26 +886,26 @@
       "tipo": "pagina",
       "identificador": "MunicipiodeSucreBolivia",
       "icono_url": "https://graph.facebook.com/MunicipiodeSucreBolivia/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "11,6 mil visualizaciones",
-      "video_id": "2059831501874895",
-      "url_video": "https://www.facebook.com/MunicipiodeSucreBolivia/videos/2059831501874895/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Gobierno Autónomo Municipal de Sucre",
+      "video_id": "1348386444042909",
+      "url_video": "https://www.facebook.com/100064413800391/videos/1348386444042909",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/MunicipiodeSucreBolivia/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 2800,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:27:37.681870+00:00",
+      "revisado_en": "2026-12-11T02:10:35.056121+00:00",
       "error": null
     },
     {
@@ -934,7 +933,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:27:55.754950+00:00",
+      "revisado_en": "2026-12-11T02:10:50.203805+00:00",
       "error": null
     },
     {
@@ -949,9 +948,9 @@
       "icono_url": "https://graph.facebook.com/GAMTDD/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "2:17:35",
-      "video_id": "1843570160223851",
-      "url_video": "https://www.facebook.com/GAMTDD/videos/1843570160223851/",
+      "titulo": "TRINIDAD SE LLENA DE MÚSICA Y ESPIRÍTU NAVIDEÑO.",
+      "video_id": "933545783179354",
+      "url_video": "https://www.facebook.com/GAMTDD/videos/933545783179354/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -966,7 +965,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:28:13.833675+00:00",
+      "revisado_en": "2026-12-11T02:11:08.244471+00:00",
       "error": null
     },
     {
@@ -993,7 +992,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:28:31.948310+00:00",
+      "revisado_en": "2026-12-11T02:11:26.532999+00:00",
       "error": null
     },
     {
@@ -1008,7 +1007,7 @@
       "icono_url": "https://graph.facebook.com/cobija.gob/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "3 mil visualizaciones",
+      "titulo": "3,4 mil visualizaciones",
       "video_id": "1188991876918302",
       "url_video": "https://www.facebook.com/cobija.gob/videos/1188991876918302/",
       "confianza": -340,
@@ -1026,7 +1025,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-10T08:28:50.674854+00:00",
+      "revisado_en": "2026-12-11T02:11:44.555938+00:00",
       "error": null
     }
   ]
