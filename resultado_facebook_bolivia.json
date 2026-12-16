@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generado_en": "2026-12-16T14:57:11.827324+00:00",
+  "generado_en": "2026-12-16T15:00:50.882529+00:00",
   "fuentes_revisadas": 308,
-  "en_vivo": 10,
+  "en_vivo": 13,
   "resultados": [
     {
       "nombre": "UNITEL",
@@ -4163,7 +4163,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:40:13.797199+00:00",
+      "revisado_en": "2026-12-16T14:50:43.862548+00:00",
       "error": null
     },
     {
@@ -4193,7 +4193,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:40:33.610810+00:00",
+      "revisado_en": "2026-12-16T14:51:03.070381+00:00",
       "error": null
     },
     {
@@ -4223,7 +4223,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:40:53.126398+00:00",
+      "revisado_en": "2026-12-16T14:51:22.750868+00:00",
       "error": null
     },
     {
@@ -4253,7 +4253,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:41:12.426172+00:00",
+      "revisado_en": "2026-12-16T14:51:42.056675+00:00",
       "error": null
     },
     {
@@ -4283,7 +4283,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:41:31.365404+00:00",
+      "revisado_en": "2026-12-16T14:52:01.155904+00:00",
       "error": null
     },
     {
@@ -4309,7 +4309,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:41:50.367166+00:00",
+      "revisado_en": "2026-12-16T14:52:20.327061+00:00",
       "error": null
     },
     {
@@ -4322,26 +4322,26 @@
       "tipo": "pagina",
       "identificador": "nmas.com.mx",
       "icono_url": "https://graph.facebook.com/nmas.com.mx/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
+      "en_vivo": true,
+      "estado": "live",
       "titulo": "18 mill. seguidores • 1 seguidos",
-      "video_id": "1531438042184287",
-      "url_video": "https://www.facebook.com/100044462078349/videos/1531438042184287",
-      "confianza": 30,
-      "ruta_detectada": null,
+      "video_id": "2200101020865604",
+      "url_video": "https://www.facebook.com/100044462078349/videos/2200101020865604",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/nmas.com.mx/live/",
       "motivos": [
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 95000,
       "marcadores": [
         "html_is_live",
-        "html_is_live_streaming",
-        "html_is_currently_live",
         "html_broadcast_id",
-        "html_broadcast_status"
+        "html_is_live_streaming",
+        "html_broadcast_status",
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:42:08.475623+00:00",
+      "revisado_en": "2026-12-16T14:52:38.248458+00:00",
       "error": null
     },
     {
@@ -4356,24 +4356,24 @@
       "icono_url": "https://graph.facebook.com/NoticiasCaracol/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "Noticias Caracol",
-      "video_id": "1189779440189590",
-      "url_video": "https://www.facebook.com/100064733554773/videos/1189779440189590",
-      "confianza": 30,
+      "titulo": "1:08:11",
+      "video_id": "2659484291169563",
+      "url_video": "https://www.facebook.com/NoticiasCaracol/videos/2659484291169563/",
+      "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
+        "pasado:en vivo anteriores",
+        "pasado:vivo anteriores",
         "debil: en vivo "
       ],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live",
-        "html_broadcast_id",
-        "html_broadcast_status"
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:42:27.517842+00:00",
+      "revisado_en": "2026-12-16T14:52:54.584646+00:00",
       "error": null
     },
     {
@@ -4388,12 +4388,14 @@
       "icono_url": "https://graph.facebook.com/NoticiasRCN/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "Noticias RCN",
-      "video_id": "1036067252879116",
-      "url_video": "https://www.facebook.com/100066620978482/videos/1036067252879116",
-      "confianza": 60,
+      "titulo": "52:44",
+      "video_id": "1143500138491644",
+      "url_video": "https://www.facebook.com/NoticiasRCN/videos/1143500138491644/",
+      "confianza": -340,
       "ruta_detectada": null,
       "motivos": [
+        "pasado:en vivo anteriores",
+        "pasado:vivo anteriores",
         "debil: en vivo ",
         "debil:🔴 en vivo"
       ],
@@ -4401,12 +4403,10 @@
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live",
-        "html_broadcast_id",
-        "html_broadcast_status"
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:42:48.301447+00:00",
+      "revisado_en": "2026-12-16T14:53:13.135802+00:00",
       "error": null
     },
     {
@@ -4438,7 +4438,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:43:07.544288+00:00",
+      "revisado_en": "2026-12-16T14:53:31.146403+00:00",
       "error": null
     },
     {
@@ -4470,7 +4470,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:43:25.729598+00:00",
+      "revisado_en": "2026-12-16T14:53:49.510521+00:00",
       "error": null
     },
     {
@@ -4502,7 +4502,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:43:44.024458+00:00",
+      "revisado_en": "2026-12-16T14:54:07.630306+00:00",
       "error": null
     },
     {
@@ -4529,7 +4529,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:44:02.353085+00:00",
+      "revisado_en": "2026-12-16T14:54:25.946499+00:00",
       "error": null
     },
     {
@@ -4544,9 +4544,9 @@
       "icono_url": "https://graph.facebook.com/vpitv/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "29:25",
-      "video_id": "4765671583710134",
-      "url_video": "https://www.facebook.com/vpitv/videos/4765671583710134/",
+      "titulo": "1:00:41",
+      "video_id": "4663439437305373",
+      "url_video": "https://www.facebook.com/vpitv/videos/4663439437305373/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -4561,7 +4561,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:44:20.369792+00:00",
+      "revisado_en": "2026-12-16T14:54:43.777852+00:00",
       "error": null
     },
     {
@@ -4576,9 +4576,9 @@
       "icono_url": "https://graph.facebook.com/ecuavisa/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "35:17",
-      "video_id": "1919761359369413",
-      "url_video": "https://www.facebook.com/ecuavisa/videos/1919761359369413/",
+      "titulo": "32:05",
+      "video_id": "1180224171440172",
+      "url_video": "https://www.facebook.com/ecuavisa/videos/1180224171440172/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -4593,7 +4593,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:44:38.549158+00:00",
+      "revisado_en": "2026-12-16T14:55:01.863276+00:00",
       "error": null
     },
     {
@@ -4606,26 +4606,26 @@
       "tipo": "pagina",
       "identificador": "TeleamazonasEcuador",
       "icono_url": "https://graph.facebook.com/TeleamazonasEcuador/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "52:51",
-      "video_id": "1669546464666565",
-      "url_video": "https://www.facebook.com/TeleamazonasEcuador/videos/1669546464666565/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Teleamazonas",
+      "video_id": "2249050075824051",
+      "url_video": "https://www.facebook.com/100064569558722/videos/2249050075824051",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/TeleamazonasEcuador/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 12000,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:44:56.839314+00:00",
+      "revisado_en": "2026-12-16T14:55:19.839029+00:00",
       "error": null
     },
     {
@@ -4657,7 +4657,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:45:15.125200+00:00",
+      "revisado_en": "2026-12-16T14:55:34.811018+00:00",
       "error": null
     },
     {
@@ -4684,7 +4684,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:45:33.401484+00:00",
+      "revisado_en": "2026-12-16T14:55:52.836368+00:00",
       "error": null
     },
     {
@@ -4697,26 +4697,26 @@
       "tipo": "pagina",
       "identificador": "rppnoticias",
       "icono_url": "https://graph.facebook.com/rppnoticias/picture?type=large",
-      "en_vivo": true,
-      "estado": "live",
-      "titulo": "RPP Noticias",
+      "en_vivo": false,
+      "estado": "offline",
+      "titulo": "58:59",
       "video_id": "2685653938552890",
-      "url_video": "https://www.facebook.com/100070382080379/videos/2685653938552890",
-      "confianza": 100,
-      "ruta_detectada": "https://www.facebook.com/rppnoticias/live/",
+      "url_video": "https://www.facebook.com/rppnoticias/videos/2685653938552890/",
+      "confianza": -370,
+      "ruta_detectada": null,
       "motivos": [
-        "aria_live"
+        "pasado:en vivo anteriores",
+        "pasado:vivo anteriores",
+        "debil: en vivo "
       ],
-      "espectadores": 311000,
+      "espectadores": null,
       "marcadores": [
         "html_is_live",
-        "html_broadcast_id",
         "html_is_live_streaming",
-        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:45:51.488537+00:00",
+      "revisado_en": "2026-12-16T14:56:10.749012+00:00",
       "error": null
     },
     {
@@ -4749,7 +4749,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:46:06.850252+00:00",
+      "revisado_en": "2026-12-16T14:56:28.640836+00:00",
       "error": null
     },
     {
@@ -4762,27 +4762,26 @@
       "tipo": "pagina",
       "identificador": "noticias.tvperu",
       "icono_url": "https://graph.facebook.com/noticias.tvperu/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "1:00:12",
-      "video_id": "1639892433972367",
-      "url_video": "https://www.facebook.com/noticias.tvperu/videos/1639892433972367/",
-      "confianza": -340,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "TVPerú Noticias",
+      "video_id": "1541331947884065",
+      "url_video": "https://www.facebook.com/100064860121277/videos/1541331947884065",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/noticias.tvperu/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo ",
-        "debil:🔴 en vivo"
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 1500,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:46:25.169148+00:00",
+      "revisado_en": "2026-12-16T14:56:46.820005+00:00",
       "error": null
     },
     {
@@ -4795,26 +4794,26 @@
       "tipo": "pagina",
       "identificador": "el13CL",
       "icono_url": "https://graph.facebook.com/el13CL/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "3:08:57",
-      "video_id": "29548264364829991",
-      "url_video": "https://www.facebook.com/el13CL/videos/29548264364829991/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Canal 13",
+      "video_id": "1216775501009676",
+      "url_video": "https://www.facebook.com/100044177392161/videos/1216775501009676",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/el13CL/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 25000,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:46:43.380098+00:00",
+      "revisado_en": "2026-12-16T14:57:02.536559+00:00",
       "error": null
     },
     {
@@ -4846,7 +4845,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:47:02.162565+00:00",
+      "revisado_en": "2026-12-16T14:57:17.487960+00:00",
       "error": null
     },
     {
@@ -4878,7 +4877,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:47:20.634627+00:00",
+      "revisado_en": "2026-12-16T14:57:36.692346+00:00",
       "error": null
     },
     {
@@ -4910,7 +4909,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:47:39.243608+00:00",
+      "revisado_en": "2026-12-16T14:57:55.034534+00:00",
       "error": null
     },
     {
@@ -4943,7 +4942,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:47:57.401905+00:00",
+      "revisado_en": "2026-12-16T14:58:12.949107+00:00",
       "error": null
     },
     {
@@ -4970,7 +4969,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:48:15.541853+00:00",
+      "revisado_en": "2026-12-16T14:58:30.897921+00:00",
       "error": null
     },
     {
@@ -4997,7 +4996,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:48:33.580173+00:00",
+      "revisado_en": "2026-12-16T14:58:48.707387+00:00",
       "error": null
     },
     {
@@ -5012,9 +5011,9 @@
       "icono_url": "https://graph.facebook.com/noticiasrepretelcostarica/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "55:56",
-      "video_id": "2125016048266974",
-      "url_video": "https://www.facebook.com/noticiasrepretelcostarica/videos/2125016048266974/",
+      "titulo": "2:08:16",
+      "video_id": "2336756523785516",
+      "url_video": "https://www.facebook.com/noticiasrepretelcostarica/videos/2336756523785516/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -5029,7 +5028,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:48:51.631499+00:00",
+      "revisado_en": "2026-12-16T14:59:06.570910+00:00",
       "error": null
     },
     {
@@ -5061,7 +5060,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:49:09.872886+00:00",
+      "revisado_en": "2026-12-16T14:59:24.748753+00:00",
       "error": null
     },
     {
@@ -5089,7 +5088,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:49:28.818454+00:00",
+      "revisado_en": "2026-12-16T14:59:43.073387+00:00",
       "error": null
     },
     {
@@ -5121,7 +5120,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:49:47.630085+00:00",
+      "revisado_en": "2026-12-16T15:00:01.108612+00:00",
       "error": null
     },
     {
@@ -5148,7 +5147,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:50:05.791091+00:00",
+      "revisado_en": "2026-12-16T15:00:19.194564+00:00",
       "error": null
     },
     {
@@ -5180,7 +5179,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-16T03:50:23.980403+00:00",
+      "revisado_en": "2026-12-16T15:00:37.179680+00:00",
       "error": null
     },
     {
