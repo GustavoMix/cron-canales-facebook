@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generado_en": "2026-12-18T14:40:15.098182+00:00",
+  "generado_en": "2026-12-18T15:53:03.358942+00:00",
   "fuentes_revisadas": 308,
-  "en_vivo": 18,
+  "en_vivo": 23,
   "resultados": [
     {
       "nombre": "UNITEL",
@@ -3149,7 +3149,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:44:17.074845+00:00",
+      "revisado_en": "2026-12-18T15:43:02.077627+00:00",
       "error": null
     },
     {
@@ -3179,7 +3179,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:44:37.321040+00:00",
+      "revisado_en": "2026-12-18T15:43:22.247611+00:00",
       "error": null
     },
     {
@@ -3206,7 +3206,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:44:56.520803+00:00",
+      "revisado_en": "2026-12-18T15:43:41.072234+00:00",
       "error": null
     },
     {
@@ -3233,7 +3233,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:45:14.383702+00:00",
+      "revisado_en": "2026-12-18T15:43:58.891298+00:00",
       "error": null
     },
     {
@@ -3263,7 +3263,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:45:32.264466+00:00",
+      "revisado_en": "2026-12-18T15:44:16.915306+00:00",
       "error": null
     },
     {
@@ -3281,11 +3281,9 @@
       "titulo": "Tarija Conecta",
       "video_id": "1548492607097157",
       "url_video": "https://www.facebook.com/100063642995036/videos/1548492607097157",
-      "confianza": 30,
+      "confianza": 0,
       "ruta_detectada": null,
-      "motivos": [
-        "debil: en vivo "
-      ],
+      "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
@@ -3295,7 +3293,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:45:51.076647+00:00",
+      "revisado_en": "2026-12-18T15:44:35.886929+00:00",
       "error": null
     },
     {
@@ -3325,7 +3323,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:46:10.067290+00:00",
+      "revisado_en": "2026-12-18T15:44:54.721767+00:00",
       "error": null
     },
     {
@@ -3338,24 +3336,26 @@
       "tipo": "pagina",
       "identificador": "SuperFm101.5",
       "icono_url": "https://graph.facebook.com/SuperFm101.5/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
+      "en_vivo": true,
+      "estado": "live",
       "titulo": "Radio Súper FM 101.5 de Trinidad, Beni, Bolivia",
-      "video_id": "1731706775136029",
-      "url_video": "https://www.facebook.com/100034227321858/videos/1731706775136029",
-      "confianza": 0,
-      "ruta_detectada": null,
-      "motivos": [],
+      "video_id": "1942498657104209",
+      "url_video": "https://www.facebook.com/100034227321858/videos/1942498657104209",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/SuperFm101.5/live/",
+      "motivos": [
+        "aria_live"
+      ],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
-        "html_is_live_streaming",
-        "html_is_currently_live",
         "html_broadcast_id",
-        "html_broadcast_status"
+        "html_is_live_streaming",
+        "html_broadcast_status",
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:46:28.938330+00:00",
+      "revisado_en": "2026-12-18T15:45:13.432481+00:00",
       "error": null
     },
     {
@@ -3384,7 +3384,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:46:47.736178+00:00",
+      "revisado_en": "2026-12-18T15:45:28.415766+00:00",
       "error": null
     },
     {
@@ -3416,7 +3416,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:47:06.471297+00:00",
+      "revisado_en": "2026-12-18T15:45:47.134428+00:00",
       "error": null
     },
     {
@@ -3448,7 +3448,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:47:24.246597+00:00",
+      "revisado_en": "2026-12-18T15:46:05.103900+00:00",
       "error": null
     },
     {
@@ -3461,26 +3461,26 @@
       "tipo": "pagina",
       "identificador": "calientesantacruz",
       "icono_url": "https://graph.facebook.com/calientesantacruz/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "48:27",
-      "video_id": "1556288770897656",
-      "url_video": "https://www.facebook.com/calientesantacruz/videos/1556288770897656/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Radio Caliente en Vivo",
+      "video_id": "1899163061087339",
+      "url_video": "https://www.facebook.com/100063500036706/videos/1899163061087339",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/calientesantacruz/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 3500,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:47:42.905689+00:00",
+      "revisado_en": "2026-12-18T15:46:23.506755+00:00",
       "error": null
     },
     {
@@ -3506,7 +3506,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:48:01.046837+00:00",
+      "revisado_en": "2026-12-18T15:46:39.583051+00:00",
       "error": null
     },
     {
@@ -3521,9 +3521,9 @@
       "icono_url": "https://graph.facebook.com/radiolider97/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "244 visualizaciones",
-      "video_id": "1752110013150258",
-      "url_video": "https://www.facebook.com/radiolider97/videos/1752110013150258/",
+      "titulo": "66 visualizaciones",
+      "video_id": "2034231450869327",
+      "url_video": "https://www.facebook.com/radiolider97/videos/2034231450869327/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -3538,7 +3538,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:48:18.506674+00:00",
+      "revisado_en": "2026-12-18T15:46:57.101657+00:00",
       "error": null
     },
     {
@@ -3551,26 +3551,26 @@
       "tipo": "pagina",
       "identificador": "radiogentebolivia",
       "icono_url": "https://graph.facebook.com/radiogentebolivia/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "1:49:36",
-      "video_id": "1965195821522290",
-      "url_video": "https://www.facebook.com/radiogentebolivia/videos/1965195821522290/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Radio Gente",
+      "video_id": "1170425375351826",
+      "url_video": "https://www.facebook.com/100079594758801/videos/1170425375351826",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/radiogentebolivia/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 2000,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:48:36.711747+00:00",
+      "revisado_en": "2026-12-18T15:47:15.085498+00:00",
       "error": null
     },
     {
@@ -3596,7 +3596,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:48:54.484318+00:00",
+      "revisado_en": "2026-12-18T15:47:30.362039+00:00",
       "error": null
     },
     {
@@ -3609,26 +3609,26 @@
       "tipo": "pagina",
       "identificador": "radiokollasuyocambalache",
       "icono_url": "https://graph.facebook.com/radiokollasuyocambalache/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "2:01:24",
-      "video_id": "2704929506631733",
-      "url_video": "https://www.facebook.com/radiokollasuyocambalache/videos/2704929506631733/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Radio Kollasuyo Cambalache",
+      "video_id": "1144278365325929",
+      "url_video": "https://www.facebook.com/100050449661629/videos/1144278365325929",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/radiokollasuyocambalache/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 4300,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:49:11.932388+00:00",
+      "revisado_en": "2026-12-18T15:47:47.834381+00:00",
       "error": null
     },
     {
@@ -3655,7 +3655,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:49:29.768288+00:00",
+      "revisado_en": "2026-12-18T15:48:02.166961+00:00",
       "error": null
     },
     {
@@ -3681,7 +3681,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:49:47.386651+00:00",
+      "revisado_en": "2026-12-18T15:48:20.179973+00:00",
       "error": null
     },
     {
@@ -3708,7 +3708,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:50:04.819109+00:00",
+      "revisado_en": "2026-12-18T15:48:37.711893+00:00",
       "error": null
     },
     {
@@ -3721,26 +3721,26 @@
       "tipo": "pagina",
       "identificador": "ecoradiobolivia",
       "icono_url": "https://graph.facebook.com/ecoradiobolivia/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "SIN PERMISO RADIO QHANA 98.5 FM JUEVES 17 DE DICIEMBRE",
-      "video_id": "2700818773715247",
-      "url_video": "https://www.facebook.com/ecoradiobolivia/videos/2700818773715247/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "ECO Live Streaming Bolivia",
+      "video_id": "4636517953253316",
+      "url_video": "https://www.facebook.com/100063653526354/videos/4636517953253316",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/ecoradiobolivia/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 1000,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:50:22.511645+00:00",
+      "revisado_en": "2026-12-18T15:48:55.675115+00:00",
       "error": null
     },
     {
@@ -3772,7 +3772,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:50:40.274323+00:00",
+      "revisado_en": "2026-12-18T15:49:11.049216+00:00",
       "error": null
     },
     {
@@ -3787,9 +3787,9 @@
       "icono_url": "https://graph.facebook.com/FmBolivia/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "2,9 mil visualizaciones",
-      "video_id": "4499742000337585",
-      "url_video": "https://www.facebook.com/FmBolivia/videos/4499742000337585/",
+      "titulo": "18:19",
+      "video_id": "2710540736045552",
+      "url_video": "https://www.facebook.com/FmBolivia/videos/2710540736045552/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -3804,7 +3804,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:50:58.198173+00:00",
+      "revisado_en": "2026-12-18T15:49:33.394948+00:00",
       "error": null
     },
     {
@@ -3836,7 +3836,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:51:16.129451+00:00",
+      "revisado_en": "2026-12-18T15:49:51.413994+00:00",
       "error": null
     },
     {
@@ -3863,7 +3863,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:51:34.026658+00:00",
+      "revisado_en": "2026-12-18T15:50:09.380381+00:00",
       "error": null
     },
     {
@@ -3890,7 +3890,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:51:51.866369+00:00",
+      "revisado_en": "2026-12-18T15:50:27.216361+00:00",
       "error": null
     },
     {
@@ -3922,7 +3922,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:52:09.648835+00:00",
+      "revisado_en": "2026-12-18T15:50:45.265862+00:00",
       "error": null
     },
     {
@@ -3956,7 +3956,7 @@
         "texto_en_directo"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:52:27.478654+00:00",
+      "revisado_en": "2026-12-18T15:51:03.331043+00:00",
       "error": null
     },
     {
@@ -3983,7 +3983,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:52:45.250031+00:00",
+      "revisado_en": "2026-12-18T15:51:21.280996+00:00",
       "error": null
     },
     {
@@ -4009,7 +4009,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:53:03.036714+00:00",
+      "revisado_en": "2026-12-18T15:51:39.145321+00:00",
       "error": null
     },
     {
@@ -4041,7 +4041,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:53:20.429124+00:00",
+      "revisado_en": "2026-12-18T15:51:56.626487+00:00",
       "error": null
     },
     {
@@ -4069,7 +4069,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:53:38.171700+00:00",
+      "revisado_en": "2026-12-18T15:52:14.474008+00:00",
       "error": null
     },
     {
@@ -4101,7 +4101,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:53:56.071591+00:00",
+      "revisado_en": "2026-12-18T15:52:32.297899+00:00",
       "error": null
     },
     {
@@ -4133,7 +4133,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-18T08:54:13.854784+00:00",
+      "revisado_en": "2026-12-18T15:52:50.169800+00:00",
       "error": null
     },
     {
