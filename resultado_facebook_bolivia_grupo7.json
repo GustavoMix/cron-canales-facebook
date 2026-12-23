@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generado_en": "2026-12-23T15:58:17.865044+00:00",
+  "generado_en": "2026-12-23T21:05:58.629764+00:00",
   "fuentes_revisadas": 34,
-  "en_vivo": 0,
+  "en_vivo": 2,
   "resultados": [
     {
       "nombre": "La Patria (Oruro)",
@@ -31,7 +31,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:47:59.305801+00:00",
+      "revisado_en": "2026-12-23T20:55:53.314816+00:00",
       "error": null
     },
     {
@@ -44,24 +44,26 @@
       "tipo": "pagina",
       "identificador": "ImagenTVNoticias",
       "icono_url": "https://graph.facebook.com/ImagenTVNoticias/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
+      "en_vivo": true,
+      "estado": "live",
       "titulo": "Imagen Noticias",
-      "video_id": "2218952752062430",
-      "url_video": "https://www.facebook.com/100068309486301/videos/2218952752062430",
-      "confianza": 0,
-      "ruta_detectada": null,
-      "motivos": [],
-      "espectadores": null,
+      "video_id": "1215211427825179",
+      "url_video": "https://www.facebook.com/100068309486301/videos/1215211427825179",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/ImagenTVNoticias/live/",
+      "motivos": [
+        "aria_live"
+      ],
+      "espectadores": 28000,
       "marcadores": [
         "html_is_live",
-        "html_is_live_streaming",
-        "html_is_currently_live",
         "html_broadcast_id",
-        "html_broadcast_status"
+        "html_is_live_streaming",
+        "html_broadcast_status",
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:48:18.824564+00:00",
+      "revisado_en": "2026-12-23T20:56:12.118841+00:00",
       "error": null
     },
     {
@@ -91,7 +93,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:48:37.733897+00:00",
+      "revisado_en": "2026-12-23T20:56:26.719697+00:00",
       "error": null
     },
     {
@@ -104,24 +106,26 @@
       "tipo": "pagina",
       "identificador": "OnceNoticiasTV",
       "icono_url": "https://graph.facebook.com/OnceNoticiasTV/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
+      "en_vivo": true,
+      "estado": "live",
       "titulo": "Once Noticias",
-      "video_id": "4323838571081736",
-      "url_video": "https://www.facebook.com/100050664391420/videos/4323838571081736",
-      "confianza": 0,
-      "ruta_detectada": null,
-      "motivos": [],
-      "espectadores": null,
+      "video_id": "1735708658189095",
+      "url_video": "https://www.facebook.com/100050664391420/videos/1735708658189095",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/OnceNoticiasTV/live/",
+      "motivos": [
+        "aria_live"
+      ],
+      "espectadores": 3000,
       "marcadores": [
         "html_is_live",
-        "html_is_live_streaming",
-        "html_is_currently_live",
         "html_broadcast_id",
-        "html_broadcast_status"
+        "html_is_live_streaming",
+        "html_broadcast_status",
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:48:56.554320+00:00",
+      "revisado_en": "2026-12-23T20:56:45.512388+00:00",
       "error": null
     },
     {
@@ -151,7 +155,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:49:15.111687+00:00",
+      "revisado_en": "2026-12-23T20:57:01.695398+00:00",
       "error": null
     },
     {
@@ -167,8 +171,8 @@
       "en_vivo": false,
       "estado": "offline",
       "titulo": "eltrece",
-      "video_id": "1186134580570528",
-      "url_video": "https://www.facebook.com/100044331851333/videos/1186134580570528",
+      "video_id": "1507725571525050",
+      "url_video": "https://www.facebook.com/100044331851333/videos/1507725571525050",
       "confianza": 0,
       "ruta_detectada": null,
       "motivos": [],
@@ -181,7 +185,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:49:34.703352+00:00",
+      "revisado_en": "2026-12-23T20:57:21.596609+00:00",
       "error": null
     },
     {
@@ -199,9 +203,11 @@
       "titulo": "Mega.tv",
       "video_id": "1906143544143351",
       "url_video": "https://www.facebook.com/100044198840954/videos/1906143544143351",
-      "confianza": 0,
+      "confianza": 30,
       "ruta_detectada": null,
-      "motivos": [],
+      "motivos": [
+        "debil: en vivo "
+      ],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
@@ -211,7 +217,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:49:58.554266+00:00",
+      "revisado_en": "2026-12-23T20:57:43.901445+00:00",
       "error": null
     },
     {
@@ -241,7 +247,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:50:18.063397+00:00",
+      "revisado_en": "2026-12-23T20:58:03.130137+00:00",
       "error": null
     },
     {
@@ -256,24 +262,22 @@
       "icono_url": "https://graph.facebook.com/citytv.com.co/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "24:41",
-      "video_id": "1447617083978199",
-      "url_video": "https://www.facebook.com/citytv.com.co/videos/1447617083978199/",
-      "confianza": -370,
+      "titulo": "Citytv.com.co",
+      "video_id": "1198039565976088",
+      "url_video": "https://www.facebook.com/100064642395672/videos/1198039565976088",
+      "confianza": 0,
       "ruta_detectada": null,
-      "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
-      ],
+      "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:50:38.125306+00:00",
+      "revisado_en": "2026-12-23T20:58:22.841603+00:00",
       "error": null
     },
     {
@@ -299,7 +303,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:50:56.791004+00:00",
+      "revisado_en": "2026-12-23T20:58:41.697824+00:00",
       "error": null
     },
     {
@@ -326,7 +330,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:51:14.942717+00:00",
+      "revisado_en": "2026-12-23T20:58:59.589481+00:00",
       "error": null
     },
     {
@@ -358,7 +362,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:51:32.838492+00:00",
+      "revisado_en": "2026-12-23T20:59:17.410917+00:00",
       "error": null
     },
     {
@@ -390,7 +394,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:51:50.865908+00:00",
+      "revisado_en": "2026-12-23T20:59:35.434832+00:00",
       "error": null
     },
     {
@@ -417,7 +421,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:52:08.769782+00:00",
+      "revisado_en": "2026-12-23T20:59:53.208653+00:00",
       "error": null
     },
     {
@@ -444,7 +448,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:52:26.610374+00:00",
+      "revisado_en": "2026-12-23T21:00:11.023362+00:00",
       "error": null
     },
     {
@@ -476,7 +480,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:52:44.537071+00:00",
+      "revisado_en": "2026-12-23T21:00:28.771729+00:00",
       "error": null
     },
     {
@@ -508,7 +512,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:53:02.772034+00:00",
+      "revisado_en": "2026-12-23T21:00:46.670902+00:00",
       "error": null
     },
     {
@@ -540,7 +544,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:53:20.787363+00:00",
+      "revisado_en": "2026-12-23T21:01:04.486709+00:00",
       "error": null
     },
     {
@@ -567,7 +571,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:53:38.734414+00:00",
+      "revisado_en": "2026-12-23T21:01:22.274986+00:00",
       "error": null
     },
     {
@@ -599,7 +603,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:53:56.676772+00:00",
+      "revisado_en": "2026-12-23T21:01:39.926250+00:00",
       "error": null
     },
     {
@@ -626,7 +630,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:54:14.611357+00:00",
+      "revisado_en": "2026-12-23T21:01:57.681867+00:00",
       "error": null
     },
     {
@@ -652,7 +656,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:54:32.509742+00:00",
+      "revisado_en": "2026-12-23T21:02:15.444519+00:00",
       "error": null
     },
     {
@@ -684,7 +688,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:54:50.168866+00:00",
+      "revisado_en": "2026-12-23T21:02:32.983068+00:00",
       "error": null
     },
     {
@@ -716,7 +720,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:55:08.236701+00:00",
+      "revisado_en": "2026-12-23T21:02:50.887191+00:00",
       "error": null
     },
     {
@@ -748,7 +752,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:55:26.376569+00:00",
+      "revisado_en": "2026-12-23T21:03:08.796718+00:00",
       "error": null
     },
     {
@@ -763,9 +767,9 @@
       "icono_url": "https://graph.facebook.com/televicentrohon/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "58:46",
-      "video_id": "1790391129262771",
-      "url_video": "https://www.facebook.com/televicentrohon/videos/1790391129262771/",
+      "titulo": "1:37:17",
+      "video_id": "1201148355680700",
+      "url_video": "https://www.facebook.com/televicentrohon/videos/1201148355680700/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -780,7 +784,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:55:44.360354+00:00",
+      "revisado_en": "2026-12-23T21:03:26.550654+00:00",
       "error": null
     },
     {
@@ -807,7 +811,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:56:02.378533+00:00",
+      "revisado_en": "2026-12-23T21:03:44.442585+00:00",
       "error": null
     },
     {
@@ -819,7 +823,7 @@
       "url_fuente": "https://www.facebook.com/tvnnoticias.panama/",
       "tipo": "pagina",
       "identificador": "tvnnoticias.panama",
-      "icono_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t1.30497-1/453178253_471506465671661_2781666950760530985_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=d00ff1&_nc_ohc=Y7zkVc571XEQ7kNvwGPOZm3&_nc_oc=AdoiXJat73qChUD4ALVH1dEO_6170fh7974uXw5Ep7OIfAVgW4XZ3kDY4dbu9uJfcx8&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_ss=7f389&oh=00_AQXePMYI3wnxcMtU3geBzZ_F3cbDjlAS8ZQJ3RWV-ddWqw&oe=6B53517A",
+      "icono_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t1.30497-1/453178253_471506465671661_2781666950760530985_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=d00ff1&_nc_ohc=Y7zkVc571XEQ7kNvwGNlbeV&_nc_oc=AdoUy177kZ3Y-Gyx-BhMcyt65VOhhCY0UhZ62ewE56cVrhqkYdEZYJSe6yosLVnXMXA&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_ss=7f389&oh=00_AQXGRTKGcKsC4mlyiyu7GCzZHrN4ZlrGFRwPw30kLTTn0Q&oe=6B53C1FA",
       "en_vivo": false,
       "estado": "offline",
       "titulo": null,
@@ -833,7 +837,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:56:20.344835+00:00",
+      "revisado_en": "2026-12-23T21:04:02.311385+00:00",
       "error": null
     },
     {
@@ -860,7 +864,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:56:38.020960+00:00",
+      "revisado_en": "2026-12-23T21:04:19.835843+00:00",
       "error": null
     },
     {
@@ -887,7 +891,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:56:55.924782+00:00",
+      "revisado_en": "2026-12-23T21:04:37.536616+00:00",
       "error": null
     },
     {
@@ -919,7 +923,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:57:13.937249+00:00",
+      "revisado_en": "2026-12-23T21:04:55.296123+00:00",
       "error": null
     },
     {
@@ -946,7 +950,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:57:31.917167+00:00",
+      "revisado_en": "2026-12-23T21:05:13.139838+00:00",
       "error": null
     },
     {
@@ -978,7 +982,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:57:49.800579+00:00",
+      "revisado_en": "2026-12-23T21:05:30.857354+00:00",
       "error": null
     },
     {
@@ -1010,7 +1014,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-23T15:58:07.720364+00:00",
+      "revisado_en": "2026-12-23T21:05:48.707809+00:00",
       "error": null
     }
   ]
