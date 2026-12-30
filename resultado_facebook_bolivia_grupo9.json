@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generado_en": "2026-12-30T08:18:02.820365+00:00",
+  "generado_en": "2026-12-30T16:30:29.238716+00:00",
   "fuentes_revisadas": 34,
-  "en_vivo": 0,
+  "en_vivo": 2,
   "resultados": [
     {
       "nombre": "Punto Tv Tarija",
@@ -13,7 +13,7 @@
       "url_fuente": "https://www.facebook.com/p/Punto-Tv-Tarija-100068138313628/",
       "tipo": "pagina",
       "identificador": "100068138313628",
-      "icono_url": null,
+      "icono_url": "https://puntotv.net/logo/pinto%20tv.jpg",
       "en_vivo": false,
       "estado": "offline",
       "titulo": "Punto Tv Tarija",
@@ -31,7 +31,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:07:55.127093+00:00",
+      "revisado_en": "2026-12-30T16:20:25.021504+00:00",
       "error": null
     },
     {
@@ -61,7 +61,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:08:14.782380+00:00",
+      "revisado_en": "2026-12-30T16:20:44.901202+00:00",
       "error": null
     },
     {
@@ -74,24 +74,26 @@
       "tipo": "pagina",
       "identificador": "brujuladigitalbolivia",
       "icono_url": "https://graph.facebook.com/brujuladigitalbolivia/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
+      "en_vivo": true,
+      "estado": "live",
       "titulo": "Brújula Digital Bolivia",
-      "video_id": "2278770926317883",
-      "url_video": "https://www.facebook.com/100063674373306/videos/2278770926317883",
-      "confianza": 0,
-      "ruta_detectada": null,
-      "motivos": [],
-      "espectadores": null,
+      "video_id": "3107204359624588",
+      "url_video": "https://www.facebook.com/100063674373306/videos/3107204359624588",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/brujuladigitalbolivia/live/",
+      "motivos": [
+        "aria_live"
+      ],
+      "espectadores": 1900,
       "marcadores": [
         "html_is_live",
-        "html_is_live_streaming",
-        "html_is_currently_live",
         "html_broadcast_id",
-        "html_broadcast_status"
+        "html_is_live_streaming",
+        "html_broadcast_status",
+        "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:08:33.369459+00:00",
+      "revisado_en": "2026-12-30T16:21:03.775407+00:00",
       "error": null
     },
     {
@@ -117,7 +119,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:08:52.658133+00:00",
+      "revisado_en": "2026-12-30T16:21:18.890153+00:00",
       "error": null
     },
     {
@@ -147,7 +149,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:09:10.079510+00:00",
+      "revisado_en": "2026-12-30T16:21:36.275809+00:00",
       "error": null
     },
     {
@@ -179,7 +181,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:09:28.717998+00:00",
+      "revisado_en": "2026-12-30T16:21:54.989451+00:00",
       "error": null
     },
     {
@@ -205,7 +207,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:09:48.326259+00:00",
+      "revisado_en": "2026-12-30T16:22:14.244204+00:00",
       "error": null
     },
     {
@@ -218,26 +220,26 @@
       "tipo": "pagina",
       "identificador": "RadioOmasuyo",
       "icono_url": "https://graph.facebook.com/RadioOmasuyo/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "3:03:09",
-      "video_id": "2723163101446068",
-      "url_video": "https://www.facebook.com/RadioOmasuyo/videos/2723163101446068/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Rádio Omasuyo",
+      "video_id": "1725846919169616",
+      "url_video": "https://www.facebook.com/100063699212995/videos/1725846919169616",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/RadioOmasuyo/live/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 30000,
       "marcadores": [
         "html_is_live",
+        "html_broadcast_id",
         "html_is_live_streaming",
+        "html_broadcast_status",
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:10:05.701267+00:00",
+      "revisado_en": "2026-12-30T16:22:31.639963+00:00",
       "error": null
     },
     {
@@ -252,25 +254,24 @@
       "icono_url": "https://graph.facebook.com/lavozdebrassp/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1:45:07",
-      "video_id": "1642192587234718",
-      "url_video": "https://www.facebook.com/lavozdebrassp/videos/1642192587234718/",
-      "confianza": -340,
+      "titulo": "Radio La Voz de Bras",
+      "video_id": "1493375936311229",
+      "url_video": "https://www.facebook.com/100063598809172/videos/1493375936311229",
+      "confianza": 30,
       "ruta_detectada": null,
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo ",
         "debil:\nen vivo\n"
       ],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:10:23.638478+00:00",
+      "revisado_en": "2026-12-30T16:22:46.566531+00:00",
       "error": null
     },
     {
@@ -285,24 +286,22 @@
       "icono_url": "https://graph.facebook.com/americalatinaradio/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "23:58",
-      "video_id": "3804655199688831",
-      "url_video": "https://www.facebook.com/americalatinaradio/videos/3804655199688831/",
-      "confianza": -370,
+      "titulo": "Radio America Látina",
+      "video_id": "2272922493616046",
+      "url_video": "https://www.facebook.com/100083266484605/videos/2272922493616046",
+      "confianza": 0,
       "ruta_detectada": null,
-      "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
-      ],
+      "motivos": [],
       "espectadores": null,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:10:41.753523+00:00",
+      "revisado_en": "2026-12-30T16:23:06.366274+00:00",
       "error": null
     },
     {
@@ -317,9 +316,9 @@
       "icono_url": "https://graph.facebook.com/RadioActivaSP/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "1:20:27",
-      "video_id": "1865992927773554",
-      "url_video": "https://www.facebook.com/RadioActivaSP/videos/1865992927773554/",
+      "titulo": "1:12:39",
+      "video_id": "2326663511526325",
+      "url_video": "https://www.facebook.com/RadioActivaSP/videos/2326663511526325/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -334,7 +333,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:10:59.829739+00:00",
+      "revisado_en": "2026-12-30T16:23:25.433806+00:00",
       "error": null
     },
     {
@@ -349,9 +348,9 @@
       "icono_url": null,
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "3:14:20",
-      "video_id": "2337354320170071",
-      "url_video": "https://www.facebook.com/100090506256593/videos/2337354320170071/",
+      "titulo": "4:30:26",
+      "video_id": "1843479866863093",
+      "url_video": "https://www.facebook.com/100090506256593/videos/1843479866863093/",
       "confianza": -370,
       "ruta_detectada": null,
       "motivos": [
@@ -366,7 +365,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:11:17.838346+00:00",
+      "revisado_en": "2026-12-30T16:23:43.426176+00:00",
       "error": null
     },
     {
@@ -393,7 +392,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:11:35.697768+00:00",
+      "revisado_en": "2026-12-30T16:24:01.407005+00:00",
       "error": null
     },
     {
@@ -425,7 +424,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:11:53.520634+00:00",
+      "revisado_en": "2026-12-30T16:24:19.188796+00:00",
       "error": null
     },
     {
@@ -457,7 +456,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:12:11.454943+00:00",
+      "revisado_en": "2026-12-30T16:24:37.512400+00:00",
       "error": null
     },
     {
@@ -484,7 +483,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:12:29.395813+00:00",
+      "revisado_en": "2026-12-30T16:24:55.627645+00:00",
       "error": null
     },
     {
@@ -516,7 +515,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:12:47.246485+00:00",
+      "revisado_en": "2026-12-30T16:25:13.411408+00:00",
       "error": null
     },
     {
@@ -543,7 +542,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:13:05.200862+00:00",
+      "revisado_en": "2026-12-30T16:25:31.401079+00:00",
       "error": null
     },
     {
@@ -575,7 +574,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:13:23.000486+00:00",
+      "revisado_en": "2026-12-30T16:25:49.168326+00:00",
       "error": null
     },
     {
@@ -603,7 +602,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:13:40.831578+00:00",
+      "revisado_en": "2026-12-30T16:26:07.275938+00:00",
       "error": null
     },
     {
@@ -635,7 +634,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:13:59.419232+00:00",
+      "revisado_en": "2026-12-30T16:26:25.288371+00:00",
       "error": null
     },
     {
@@ -667,7 +666,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:14:17.231221+00:00",
+      "revisado_en": "2026-12-30T16:26:43.121966+00:00",
       "error": null
     },
     {
@@ -699,7 +698,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:14:35.160915+00:00",
+      "revisado_en": "2026-12-30T16:27:01.079728+00:00",
       "error": null
     },
     {
@@ -726,7 +725,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:14:53.182437+00:00",
+      "revisado_en": "2026-12-30T16:27:19.012306+00:00",
       "error": null
     },
     {
@@ -754,7 +753,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:15:10.948641+00:00",
+      "revisado_en": "2026-12-30T16:27:36.776144+00:00",
       "error": null
     },
     {
@@ -786,7 +785,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:15:29.049222+00:00",
+      "revisado_en": "2026-12-30T16:27:54.845953+00:00",
       "error": null
     },
     {
@@ -801,7 +800,7 @@
       "icono_url": "https://graph.facebook.com/LeoProduccionesBrasil/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "704 visualizaciones",
+      "titulo": "709 visualizaciones",
       "video_id": "1170090018946037",
       "url_video": "https://www.facebook.com/LeoProduccionesBrasil/videos/1170090018946037/",
       "confianza": -370,
@@ -818,7 +817,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:15:47.069830+00:00",
+      "revisado_en": "2026-12-30T16:28:12.933879+00:00",
       "error": null
     },
     {
@@ -833,7 +832,7 @@
       "icono_url": null,
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "7,7 mil visualizaciones",
+      "titulo": "11,3 mil visualizaciones",
       "video_id": "2346554399474751",
       "url_video": "https://www.facebook.com/100042494835520/videos/2346554399474751/",
       "confianza": -370,
@@ -850,7 +849,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:16:05.169671+00:00",
+      "revisado_en": "2026-12-30T16:28:30.839150+00:00",
       "error": null
     },
     {
@@ -865,7 +864,7 @@
       "icono_url": "https://graph.facebook.com/INTERNACIONALLAROSA/picture?type=large",
       "en_vivo": false,
       "estado": "offline",
-      "titulo": "2,2 mil visualizaciones",
+      "titulo": "2,8 mil visualizaciones",
       "video_id": "2092354991637461",
       "url_video": "https://www.facebook.com/INTERNACIONALLAROSA/videos/2092354991637461/",
       "confianza": -370,
@@ -882,7 +881,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:16:23.385577+00:00",
+      "revisado_en": "2026-12-30T16:28:48.687545+00:00",
       "error": null
     },
     {
@@ -909,7 +908,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:16:41.293287+00:00",
+      "revisado_en": "2026-12-30T16:29:06.540453+00:00",
       "error": null
     },
     {
@@ -937,7 +936,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:16:59.185146+00:00",
+      "revisado_en": "2026-12-30T16:29:24.588089+00:00",
       "error": null
     },
     {
@@ -964,7 +963,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:17:17.095210+00:00",
+      "revisado_en": "2026-12-30T16:29:42.486173+00:00",
       "error": null
     },
     {
@@ -991,7 +990,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:17:34.867192+00:00",
+      "revisado_en": "2026-12-30T16:30:00.280341+00:00",
       "error": null
     },
     {
@@ -1023,7 +1022,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2026-12-30T08:17:52.875443+00:00",
+      "revisado_en": "2026-12-30T16:30:19.346156+00:00",
       "error": null
     }
   ]
