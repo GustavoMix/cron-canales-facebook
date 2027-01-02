@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generado_en": "2027-01-02T09:54:03.448194+00:00",
+  "generado_en": "2027-01-02T10:56:47.671649+00:00",
   "fuentes_revisadas": 308,
-  "en_vivo": 3,
+  "en_vivo": 6,
   "resultados": [
     {
       "nombre": "UNITEL",
@@ -4149,7 +4149,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:20:52.853656+00:00",
+      "revisado_en": "2027-01-02T10:46:20.651228+00:00",
       "error": null
     },
     {
@@ -4181,7 +4181,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:21:12.555716+00:00",
+      "revisado_en": "2027-01-02T10:46:40.906349+00:00",
       "error": null
     },
     {
@@ -4211,7 +4211,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:21:31.339323+00:00",
+      "revisado_en": "2027-01-02T10:46:59.417049+00:00",
       "error": null
     },
     {
@@ -4224,17 +4224,18 @@
       "tipo": "pagina",
       "identificador": "cnnchile",
       "icono_url": "https://graph.facebook.com/cnnchile/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
+      "en_vivo": true,
+      "estado": "live",
       "titulo": "CNN Chile",
-      "video_id": "1924722825616944",
-      "url_video": "https://www.facebook.com/100071424750922/videos/1924722825616944",
-      "confianza": 30,
-      "ruta_detectada": null,
+      "video_id": "1169097652582580",
+      "url_video": "https://www.facebook.com/100071424750922/videos/1169097652582580",
+      "confianza": 130,
+      "ruta_detectada": "https://www.facebook.com/cnnchile/videos/",
       "motivos": [
-        "debil: en vivo "
+        "debil: en vivo ",
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 2000,
       "marcadores": [
         "html_is_live",
         "html_is_currently_live",
@@ -4243,7 +4244,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:22:09.678041+00:00",
+      "revisado_en": "2027-01-02T10:47:19.506554+00:00",
       "error": null
     },
     {
@@ -4256,15 +4257,17 @@
       "tipo": "pagina",
       "identificador": "adnnoticiasmx",
       "icono_url": "https://graph.facebook.com/adnnoticiasmx/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
+      "en_vivo": true,
+      "estado": "live",
       "titulo": "ADN40Mx",
-      "video_id": "1791705168599280",
-      "url_video": "https://www.facebook.com/100064814259846/videos/1791705168599280",
-      "confianza": 0,
-      "ruta_detectada": null,
-      "motivos": [],
-      "espectadores": null,
+      "video_id": "29820101447616557",
+      "url_video": "https://www.facebook.com/100064814259846/videos/29820101447616557",
+      "confianza": 100,
+      "ruta_detectada": "https://www.facebook.com/adnnoticiasmx/videos/",
+      "motivos": [
+        "aria_live"
+      ],
+      "espectadores": 26000,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
@@ -4273,7 +4276,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:22:29.796702+00:00",
+      "revisado_en": "2027-01-02T10:47:39.765642+00:00",
       "error": null
     },
     {
@@ -4299,7 +4302,7 @@
         "html_is_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:22:48.734205+00:00",
+      "revisado_en": "2027-01-02T10:47:59.600205+00:00",
       "error": null
     },
     {
@@ -4329,7 +4332,7 @@
         "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:23:06.689468+00:00",
+      "revisado_en": "2027-01-02T10:48:17.514213+00:00",
       "error": null
     },
     {
@@ -4342,26 +4345,27 @@
       "tipo": "pagina",
       "identificador": "NoticiasCaracol",
       "icono_url": "https://graph.facebook.com/NoticiasCaracol/picture?type=large",
-      "en_vivo": false,
-      "estado": "offline",
-      "titulo": "1:08:11",
-      "video_id": "2659484291169563",
-      "url_video": "https://www.facebook.com/NoticiasCaracol/videos/2659484291169563/",
-      "confianza": -370,
-      "ruta_detectada": null,
+      "en_vivo": true,
+      "estado": "live",
+      "titulo": "Noticias Caracol",
+      "video_id": "1619888766824534",
+      "url_video": "https://www.facebook.com/100064733554773/videos/1619888766824534",
+      "confianza": 130,
+      "ruta_detectada": "https://www.facebook.com/NoticiasCaracol/videos/",
       "motivos": [
-        "pasado:en vivo anteriores",
-        "pasado:vivo anteriores",
-        "debil: en vivo "
+        "debil: en vivo ",
+        "aria_live"
       ],
-      "espectadores": null,
+      "espectadores": 60000,
       "marcadores": [
         "html_is_live",
         "html_is_live_streaming",
-        "html_is_currently_live"
+        "html_is_currently_live",
+        "html_broadcast_id",
+        "html_broadcast_status"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:23:26.256167+00:00",
+      "revisado_en": "2027-01-02T10:48:36.547946+00:00",
       "error": null
     },
     {
@@ -4394,7 +4398,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:23:44.107171+00:00",
+      "revisado_en": "2027-01-02T10:48:59.094308+00:00",
       "error": null
     },
     {
@@ -4426,7 +4430,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:24:02.152367+00:00",
+      "revisado_en": "2027-01-02T10:49:17.448272+00:00",
       "error": null
     },
     {
@@ -4458,7 +4462,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:24:20.012015+00:00",
+      "revisado_en": "2027-01-02T10:49:35.571926+00:00",
       "error": null
     },
     {
@@ -4490,7 +4494,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:24:37.736861+00:00",
+      "revisado_en": "2027-01-02T10:49:53.685912+00:00",
       "error": null
     },
     {
@@ -4517,7 +4521,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:24:55.829079+00:00",
+      "revisado_en": "2027-01-02T10:50:12.018876+00:00",
       "error": null
     },
     {
@@ -4549,7 +4553,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:25:13.767306+00:00",
+      "revisado_en": "2027-01-02T10:50:30.040375+00:00",
       "error": null
     },
     {
@@ -4581,7 +4585,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:25:31.653587+00:00",
+      "revisado_en": "2027-01-02T10:50:48.266638+00:00",
       "error": null
     },
     {
@@ -4613,7 +4617,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:25:49.510840+00:00",
+      "revisado_en": "2027-01-02T10:51:06.433780+00:00",
       "error": null
     },
     {
@@ -4645,7 +4649,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:26:07.524367+00:00",
+      "revisado_en": "2027-01-02T10:51:24.781181+00:00",
       "error": null
     },
     {
@@ -4672,7 +4676,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:26:25.330532+00:00",
+      "revisado_en": "2027-01-02T10:51:42.842275+00:00",
       "error": null
     },
     {
@@ -4705,7 +4709,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:26:43.227672+00:00",
+      "revisado_en": "2027-01-02T10:52:00.815107+00:00",
       "error": null
     },
     {
@@ -4738,7 +4742,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:27:01.074337+00:00",
+      "revisado_en": "2027-01-02T10:52:18.927725+00:00",
       "error": null
     },
     {
@@ -4771,7 +4775,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:27:19.127442+00:00",
+      "revisado_en": "2027-01-02T10:52:37.569875+00:00",
       "error": null
     },
     {
@@ -4803,7 +4807,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:27:36.982991+00:00",
+      "revisado_en": "2027-01-02T10:52:55.700613+00:00",
       "error": null
     },
     {
@@ -4835,7 +4839,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:27:54.810548+00:00",
+      "revisado_en": "2027-01-02T10:53:14.561640+00:00",
       "error": null
     },
     {
@@ -4867,7 +4871,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:28:13.314052+00:00",
+      "revisado_en": "2027-01-02T10:53:32.990545+00:00",
       "error": null
     },
     {
@@ -4894,7 +4898,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:28:31.557024+00:00",
+      "revisado_en": "2027-01-02T10:53:51.586331+00:00",
       "error": null
     },
     {
@@ -4927,7 +4931,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:28:49.394332+00:00",
+      "revisado_en": "2027-01-02T10:54:09.542217+00:00",
       "error": null
     },
     {
@@ -4954,7 +4958,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:29:07.362115+00:00",
+      "revisado_en": "2027-01-02T10:54:27.629418+00:00",
       "error": null
     },
     {
@@ -4981,7 +4985,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:29:25.130252+00:00",
+      "revisado_en": "2027-01-02T10:54:45.609493+00:00",
       "error": null
     },
     {
@@ -5013,7 +5017,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:29:42.852699+00:00",
+      "revisado_en": "2027-01-02T10:55:03.557618+00:00",
       "error": null
     },
     {
@@ -5045,7 +5049,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:30:00.752826+00:00",
+      "revisado_en": "2027-01-02T10:55:21.724101+00:00",
       "error": null
     },
     {
@@ -5073,7 +5077,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:30:18.570365+00:00",
+      "revisado_en": "2027-01-02T10:55:39.697531+00:00",
       "error": null
     },
     {
@@ -5101,7 +5105,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:30:36.390790+00:00",
+      "revisado_en": "2027-01-02T10:55:58.215766+00:00",
       "error": null
     },
     {
@@ -5128,7 +5132,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:30:54.293136+00:00",
+      "revisado_en": "2027-01-02T10:56:16.418671+00:00",
       "error": null
     },
     {
@@ -5160,7 +5164,7 @@
         "html_is_currently_live"
       ],
       "muro_login": false,
-      "revisado_en": "2027-01-02T03:31:12.035828+00:00",
+      "revisado_en": "2027-01-02T10:56:34.458214+00:00",
       "error": null
     },
     {
